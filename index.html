@@ -29,7 +29,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 h1,h2,h3{font-family:var(--f-d);margin:0;line-height:1.15;text-wrap:balance}
 h1{font-size:clamp(28px,5vw,42px);font-weight:800} h2{font-size:clamp(22px,3.4vw,28px);font-weight:800} h3{font-size:18px;font-weight:600}
 p{margin:0} .muted{color:var(--muted)}
-button{font:inherit;cursor:pointer}
+button{font:inherit;cursor:pointer;touch-action:manipulation;min-height:42px}
 :focus-visible{outline:3px solid var(--ac);outline-offset:2px}
 
 .top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--card);border-bottom:1px solid var(--line);margin-inline:calc(-1*max(16px,env(safe-area-inset-left,0px)));padding:8px max(16px,env(safe-area-inset-right,0px)) 8px max(16px,env(safe-area-inset-left,0px))}
@@ -223,7 +223,7 @@ textarea{min-height:70px;resize:vertical}
     <span class="eyebrow">Fasa 3 · Faham (konsep abstrak)</span>
     <div class="guide"><span class="av">CM</span><p><b class="who">Chef Muda Maya</b>Apa yang kamu terokai tadi merangkumi <b>Klasifikasi & Jenis Bahan Salad</b>, <b>Teknik Pengukuran (Heaping)</b>, dan <b>Prosedur Penyediaan, Kualiti & Penyimpanan Salad</b>.</p></div>
     <div class="eqn" id="eqn"></div>
-    <p>Istilah penting: <b>Salad bijirin (<i>Grain salad</i>)</b> ialah campuran sayuran dan bijirin (beras, gandum, barli, jagung, oat, <i>quino</i>). <b><i>Heaping</i></b> ialah istilah menyukat bahan kering supaya bertumpuk di atas rim cawan pengukur atau sudu. <b><i>Overdressing</i></b> perlu dielakkan kerana menghapuskan keunikan rasa dan tekstur bahan.</p>
+    <p>Istilah penting: <b>Salad bijirin (<i>Grain salad</i>)</b> ialah campuran sayuran dan bijirin (beras, gandum, barli, jagung, oat, <i>quinoa</i>). <b><i>Heaping</i></b> ialah istilah menyukat bahan kering supaya bertumpuk di atas rim cawan pengukur atau sudu. <b><i>Overdressing</i></b> perlu dielakkan kerana menghapuskan keunikan rasa dan tekstur bahan.</p>
     <div class="card">
       <h3>Percubaan kamu, dalam bentuk konsep</h3>
       <div class="opts" id="mapPick"></div>
@@ -350,7 +350,7 @@ $$("[data-go]").forEach(b=>b.onclick=()=>{S.done[S.phase]=true;go(+b.dataset.go)
 /* ================= FASA 1: MAKMAL SALAD ================= */
 const ITEMS=[
   {k:"sayur",e:"🥬",n:"Sayuran segar"},
-  {k:"bijirin",e:"🌾",n:"Bijirin (oat/quino)"},
+  {k:"bijirin",e:"🌾",n:"Bijirin (oat/quinoa)"},
   {k:"basuh",e:"🧼",n:"Periksa, basuh & keringkan"},
   {k:"light",e:"🫙",n:"Light dressing / on the side"},
   {k:"simpan",e:"🧻",n:"Bekas + tuala kertas"},
@@ -402,10 +402,10 @@ $("#realBtn").onclick=()=>{
   if(on)sd("cadangan","Bagus! Pastikan mangkuk sebenar berada dalam bulatan putus-putus, kemudian masukkan bahan.");
 };
 $("#emptyBtn").onclick=()=>{G.leaf.clear();renderLeaf();build();$("#leafbox").classList.remove("glow");};
-$("#startBtn").onclick=()=>{started=true;$("#startBtn").hidden=true;sd("pencetus","Misi 1: hasilkan Salad Bijirin (Grain Salad). Seret Sayuran segar dan Bijirin (oat/quino) ke dalam mangkuk, kemudian tekan Uji mangkuk.");toast("Misi 1 dimulakan");renderMissions();};
+$("#startBtn").onclick=()=>{started=true;$("#startBtn").hidden=true;sd("pencetus","Misi 1: hasilkan Salad Bijirin (Grain Salad). Seret Sayuran segar dan Bijirin (oat/quinoa) ke dalam mangkuk, kemudian tekan Uji mangkuk.");toast("Misi 1 dimulakan");renderMissions();};
 
 const MIS=[
-  {id:"m1",t:"Hasilkan Salad Bijirin (Grain Salad).",h:"Masukkan 🥬 Sayuran segar dan 🌾 Bijirin (oat/quino) ke dalam mangkuk, kemudian tekan <b>Uji mangkuk</b>.",ok:r=>r.sayur&&r.bijirin&&!r.o.includes("gelatin")},
+  {id:"m1",t:"Hasilkan Salad Bijirin (Grain Salad).",h:"Masukkan 🥬 Sayuran segar dan 🌾 Bijirin (oat/quinoa) ke dalam mangkuk, kemudian tekan <b>Uji mangkuk</b>.",ok:r=>r.sayur&&r.bijirin&&!r.o.includes("gelatin")},
   {id:"m2",t:"Sediakan salad berkualiti tanpa overdressing.",h:"Tekan <b>Kosongkan mangkuk</b>. Masukkan 🥬 Sayuran segar, 🧼 Periksa, basuh & keringkan, dan 🫙 Light dressing / on the side. Jangan guna overdressing!",ok:r=>r.sayur&&r.basuh&&r.light&&!r.o.includes("over")},
   {id:"m3",t:"Uji kesan apabila overdressing digunakan.",h:"Masukkan 🥬 Sayuran segar dan 🫗 Overdressing ke dalam mangkuk, kemudian tekan <b>Uji mangkuk</b>.",ok:r=>r.sayur&&r.o.includes("over")},
   {id:"m4",t:"Pilih kaedah penyimpanan salad yang betul.",h:"Tekan <b>Kosongkan mangkuk</b>. Masukkan 🥬 Sayuran segar dan 🧻 Bekas + tuala kertas, kemudian tekan <b>Uji mangkuk</b>.",ok:r=>r.sayur&&r.simpan}
@@ -534,8 +534,8 @@ function renderRO(){
   $("#logBody").innerHTML=d.map((r,i)=>`<tr><td>${i+1}</td><td>${r.sayur?"Sayur":""}${r.bijirin?" + Bijirin":""}</td><td>${r.basuh?"Basuh":""}${r.light?" + Light dressing":""}</td><td>${r.simpan?"Bekas+tuala kertas":"–"}</td><td>${r.o.map(k=>NAME[k]).join(", ")||"–"}</td><td><b>${r.ok?"berjaya":"kurang berkualiti"}</b></td></tr>`).join("")+(own?"":`<tr><td colspan="6" class="muted">Contoh data. Kembali ke fasa Alami untuk menghasilkan data kamu sendiri.</td></tr>`);
   const qs=[
     {q:"Apa yang berubah apabila <b><i>dressing</i> ditambah secara berlebihan (<i>overdressing</i>)</b> dalam salad?",o:["Menghapuskan keunikan rasa dan tekstur bahan","Menjadikan salad lebih rangup","Tiada perubahan"],a:0,why:"Overdressing boleh menghapuskan keunikan rasa dan tekstur bahan-bahan dalam salad."},
-    {q:"Apa yang berubah pada <b><i>grain salad</i></b> apabila bahan bijirin dikeluarkan?",o:["Bukan lagi salad bijirin (hanya sayuran)","Rasa menjadi lebih masin","Berubah menjadi salad gelatin"],a:0,why:"Grain salad ialah campuran di antara sayuran dan bijirin seperti beras, gandum, barli, jagung, oat dan quino."},
-    {q:"Apa yang berubah apabila buah hancur ketika dipotong untuk salad buah tetapi <b>tidak dicelup dalam asid</b> (seperti jus buah <i>tart</i>)?",o:["Rupa dan tekstur terjejas","Buah menjadi lebih manis","Buah bertambah segar"],a:0,why:"Buah yang hancur apabila dipotong perlu dicelup ke dalam asid seperti jus buah tart."}
+    {q:"Apa yang berubah pada <b><i>grain salad</i></b> apabila bahan bijirin dikeluarkan?",o:["Bukan lagi salad bijirin (hanya sayuran)","Rasa menjadi lebih masin","Berubah menjadi salad gelatin"],a:0,why:"Grain salad ialah campuran di antara sayuran dan bijirin seperti beras, gandum, barli, jagung, oat dan quinoa."},
+    {q:"Apa yang berubah apabila buah hancur ketika dipotong untuk salad buah tetapi <b>tidak dicelup dalam asid</b> (seperti jus buah <i>tart</i>)?",o:["Rupa dan tekstur terjejas","Buah menjadi lebih manis","Buah bertambah segar"],a:0,why:"Buah yang hancur apabila dipotong perlu dicelup ke dalam asid seperti jus buah tart (contoh: jus lemon/limau)."}
   ];
   let i=0;const show=()=>{const q=qs[i];$("#roQ").innerHTML=`<h3>Renung ${i+1}/3</h3><p>${q.q}</p><div class="opts">${q.o.map((o,k)=>`<button class="opt" data-k="${k}">${o}</button>`).join("")}</div><div id="roFb"></div>`;
     $$("#roQ .opt").forEach(b=>b.onclick=()=>{if($("#roQ .right"))return;const ok=+b.dataset.k===q.a;b.classList.add(ok?"right":"wrong");if(!ok)$$("#roQ .opt")[q.a].classList.add("right");if(ok){star(1);sd("pujian","Tepat sekali!");}else sd("cadangan","Lihat semula log percubaan dan penerangan.");
@@ -551,7 +551,7 @@ function mic(btn,ta,stat,cb){
       r.onend=()=>{btn.classList.remove("on");if(stat.textContent.startsWith("Mendengar"))stat.textContent="Selesai. Jawapan kamu sedang disemak.";if(cb)cb();};r.start();}catch(e){stat.textContent="Suara ke teks tidak dapat dimulakan. Taip sahaja.";}};
 }
 mic($("#roMic"),$("#roText"),$("#roMicStat"),()=>$("#roCheck").click());
-const RO_K=[["menghapuskan rasa/tekstur",/hapus|hilang|rosak|rasa|tekstur/],["bijirin",/bijirin|beras|gandum|barli|jagung|oat|quino|grain/],["asid / jus buah tart",/asid|tart|jus|buah/]];
+const RO_K=[["menghapuskan rasa/tekstur",/hapus|hilang|rosak|rasa|tekstur/],["bijirin",/bijirin|beras|gandum|barli|jagung|oat|quinoa|quino|grain/],["asid / jus buah tart",/asid|tart|jus|buah|lemon|limau/]];
 $("#roCheck").onclick=()=>{const n=sdCheck($("#roText").value,RO_K,$("#roTxtFb"));if(n>=2&&!S.roStar){S.roStar=true;star(1);}};
 $("#roText").value=S.roText||"";$("#roText").oninput=()=>{S.roText=$("#roText").value;save();};
 
@@ -577,7 +577,7 @@ $("#acCheck").onclick=()=>{const n=sdCheck($("#acText").value,AC_K,$("#acFb"));i
 if(window.AIAdaptif){
   AIAdaptif.kuiz("#kuizSalad",{
     soalan:[
-      {lvl:1,c:"jenis",t:"Manakah antara berikut merupakan contoh bijirin untuk menghasilkan <i>grain salad</i>?",o:["Beras, gandum, barli, jagung, oat, quino","Gelatin","Keju","Daging lembu"],a:"Beras, gandum, barli, jagung, oat, quino",h:"Fikirkan bahan bijirin yang dicampur dengan sayuran."},
+      {lvl:1,c:"jenis",t:"Manakah antara berikut merupakan contoh bijirin untuk menghasilkan <i>grain salad</i>?",o:["Beras, gandum, barli, jagung, oat, quinoa","Gelatin","Keju","Daging lembu"],a:"Beras, gandum, barli, jagung, oat, quinoa",h:"Fikirkan bahan bijirin yang dicampur dengan sayuran."},
       {lvl:1,c:"prosedur",t:"Apakah perkara pertama yang perlu dilakukan ketika menyediakan hidangan salad?",o:["Memeriksa sayur-sayuran","Tambah dressing","Hias salad","Keringkan sayur-sayuran"],a:"Memeriksa sayur-sayuran",h:"Sebelum direndam atau dibasuh, apa yang perlu dipastikan dahulu?"},
       {lvl:1,c:"kualiti",t:"Manakah antara berikut BUKAN sebahagian daripada 5 ciri kualiti salad?",o:["Kos","Kesegaran","Tekstur","Rasa / Rupa / Perasa"],a:"Kos",h:"Ciri kualiti salad berkaitan dengan deria makan dan penampilan."},
       {lvl:2,c:"sukatan",t:"Apakah maksud istilah <i>heaping</i> semasa mengukur bahan?",o:["Bahan kering ditambah supaya bertumpuk di atas rim cawan pengukur atau sudu","Bahan cecair disukat di paras mata","Bahan melekit ditekan dalam cawan","Bahan diratakan dengan pisau"],a:"Bahan kering ditambah supaya bertumpuk di atas rim cawan pengukur atau sudu",h:"Ia melibatkan bahan kering dan permukaan atas rim alat pengukur."},
@@ -600,8 +600,8 @@ if(window.AIAdaptif){
 
 /* ================= FASA 4: CUBA ================= */
 const CH=[
-  {id:"c1",lvl:1,h:"Semak contoh bijirin untuk grain salad: beras, gandum, barli, jagung, oat, quino.",t:"Pesanan Pelanggan Grain Salad",i:"🌾",d:"Pelanggan memesan grain salad di restoran, tetapi stok beras dan barli habis. Adakah oat atau quino bersama sayuran masih boleh menghasilkan grain salad yang sah?",yes:true,why:"Ya! Oat dan quino adalah antara contoh bijirin yang digunakan dalam grain salad."},
-  {id:"c2",lvl:2,h:"Buah hancur ketika dipotong perlu dirawat dengan bahan berasid.",t:"Salad Buah Hancur di Dapur",i:"🍓",d:"Semasa menyediakan salad buah untuk jamuan, sebahagian potongan buah menjadi hancur. Adakah mencelupkannya ke dalam jus buah tart (asid) adalah tindakan yang betul?",yes:true,why:"Betul! Apabila buah hancur ketika dipotong, ia perlu dicelup ke dalam asid seperti jus buah tart."},
+  {id:"c1",lvl:1,h:"Semak contoh bijirin untuk grain salad: beras, gandum, barli, jagung, oat, quinoa.",t:"Pesanan Pelanggan Grain Salad",i:"🌾",d:"Pelanggan memesan grain salad di restoran, tetapi stok beras dan barli habis. Adakah oat atau quinoa bersama sayuran masih boleh menghasilkan grain salad yang sah?",yes:true,why:"Ya! Oat dan quinoa adalah antara contoh bijirin yang digunakan dalam grain salad."},
+  {id:"c2",lvl:2,h:"Buah hancur ketika dipotong perlu dirawat dengan bahan berasid.",t:"Salad Buah Hancur di Dapur",i:"🍓",d:"Semasa menyediakan salad buah untuk jamuan, sebahagian potongan buah menjadi hancur. Adakah mencelupkannya ke dalam jus buah tart (asid) adalah tindakan yang betul?",yes:true,why:"Betul! Apabila buah hancur ketika dipotong, ia perlu dicelup ke dalam asid seperti jus buah tart (contoh: jus lemon/limau)."},
   {id:"c3",lvl:3,h:"Ingat kesan overdressing terhadap rasa dan tekstur.",t:"Kawalan Dressing di Kafe",i:"🫗",d:"Pekerja baharu menuangkan dressing yang banyak (overdressing) terus ke dalam salad sebelum dihidang. Adakah ini mengekalkan keunikan rasa dan tekstur bahan salad?",yes:false,why:"Tidak! Overdressing boleh menghapuskan keunikan rasa dan tekstur bahan-bahan dalam salad."}
 ];
 const A={cur:null,t0:0};
