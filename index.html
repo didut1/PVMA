@@ -1,1086 +1,678 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ms">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lawatan Industri SKM 2 — Kilang Nestlé Rembau</title>
-  <!-- Google Fonts: Anton untuk tajuk poster, Plus Jakarta Sans untuk bacaan mudah -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <style>
-    /* ==========================================================================
-       PEMBOLEHUBAH REKA BENTUK (GAYA REKA BENTUK A - NEO-BRUTALIS)
-       ========================================================================== */
-    :root {
-      --teal: #0B6E69;
-      --teal-dark: #08534F;
-      --yellow: #F5D042;
-      --orange: #E05A33;
-      --orange-hover: #c94c28;
-      --green: #3CA35B;
-      --ink: #141414;
-      --cream: #FFFBEB;
-      --white: #FFFFFF;
-      --shadow-hard: 4px 4px 0 var(--ink);
-      --shadow-hard-lg: 6px 6px 0 var(--ink);
-      --border-thick: 2.5px solid var(--ink);
-      --radius-lg: 18px;
-      --radius-md: 14px;
-      --radius-sm: 10px;
-    }
-
-    *, *::before, *::after {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-      background-color: var(--yellow);
-      color: var(--ink);
-      line-height: 1.5;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    /* Bekas utama responsif */
-    .container {
-      width: 100%;
-      max-width: 540px;
-      margin: 0 auto;
-      padding: 0 16px;
-    }
-
-    /* ==========================================================================
-       BAHAGIAN HERO (TEAL GELAP)
-       ========================================================================== */
-    .hero {
-      background-color: var(--teal);
-      color: var(--white);
-      padding-top: 20px;
-      position: relative;
-      overflow: hidden;
-      border-bottom: 4px solid var(--ink);
-    }
-
-    .top-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 18px;
-    }
-
-    .badge {
-      display: inline-block;
-      background-color: var(--ink);
-      color: var(--yellow);
-      font-size: 0.78rem;
-      font-weight: 700;
-      padding: 6px 14px;
-      border-radius: 999px;
-      letter-spacing: 0.02em;
-    }
-
-    .hero-quick-btn {
-      background-color: var(--white);
-      color: var(--ink);
-      border: 2px solid var(--ink);
-      box-shadow: 2px 2px 0 var(--ink);
-      border-radius: 999px;
-      font-size: 0.78rem;
-      font-weight: 800;
-      padding: 6px 14px;
-      cursor: pointer;
-      transition: transform 0.1s ease, box-shadow 0.1s ease;
-    }
-
-    .hero-quick-btn:active {
-      transform: translate(2px, 2px);
-      box-shadow: 0 0 0 var(--ink);
-    }
-
-    .hero-title {
-      font-family: 'Anton', sans-serif;
-      font-size: clamp(2.4rem, 9vw, 3.4rem);
-      line-height: 0.96;
-      text-transform: uppercase;
-      letter-spacing: 0.015em;
-      margin-bottom: 12px;
-      color: var(--white);
-    }
-
-    .hero-subtitle {
-      font-size: 1rem;
-      color: #e6f4f3;
-      font-weight: 500;
-      margin-bottom: 18px;
-      max-width: 440px;
-    }
-
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 18px;
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-weight: 800;
-      font-size: 0.95rem;
-      padding: 12px 18px;
-      border: var(--border-thick);
-      border-radius: var(--radius-md);
-      cursor: pointer;
-      text-decoration: none;
-      transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.15s ease;
-      -webkit-tap-highlight-color: transparent;
-    }
-
-    .btn-primary {
-      background-color: var(--orange);
-      color: var(--white);
-      box-shadow: var(--shadow-hard);
-    }
-
-    .btn-primary:hover {
-      background-color: var(--orange-hover);
-    }
-
-    .btn-primary:active {
-      transform: translate(3px, 3px);
-      box-shadow: 1px 1px 0 var(--ink);
-    }
-
-    .btn-secondary {
-      background-color: var(--yellow);
-      color: var(--ink);
-      box-shadow: var(--shadow-hard);
-    }
-
-    .btn-secondary:active {
-      transform: translate(3px, 3px);
-      box-shadow: 1px 1px 0 var(--ink);
-    }
-
-    .btn-full {
-      width: 100%;
-    }
-
-    .hero-illustration {
-      display: block;
-      width: 100%;
-      max-width: 540px;
-      margin: 0 auto -2px;
-      height: auto;
-    }
-
-    /* ==========================================================================
-       BAHAGIAN UTAMA (KUNING TERANG)
-       ========================================================================== */
-    main {
-      padding: 22px 0 48px;
-    }
-
-    /* 3 Kotak Info Hitam Arang */
-    .info-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 10px;
-      margin-bottom: 24px;
-    }
-
-    .info-box {
-      background-color: var(--ink);
-      border-radius: var(--radius-md);
-      padding: 13px 8px;
-      text-align: center;
-      color: var(--white);
-    }
-
-    .info-box .val {
-      font-family: 'Anton', sans-serif;
-      font-size: 1.25rem;
-      color: var(--yellow);
-      line-height: 1.15;
-      letter-spacing: 0.02em;
-    }
-
-    .info-box .lbl {
-      font-size: 0.75rem;
-      color: #e2e8f0;
-      margin-top: 3px;
-      font-weight: 600;
-    }
-
-    /* Tajuk Seksyen */
-    .section-heading {
-      font-size: 1.25rem;
-      font-weight: 800;
-      color: var(--ink);
-      margin-bottom: 12px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      letter-spacing: -0.01em;
-    }
-
-    .section-tag {
-      font-size: 0.72rem;
-      font-weight: 700;
-      background-color: var(--white);
-      border: 1.5px solid var(--ink);
-      padding: 3px 10px;
-      border-radius: 999px;
-    }
-
-    /* Kad Maklumat Lokasi */
-    .location-card {
-      background-color: var(--white);
-      border: var(--border-thick);
-      border-radius: var(--radius-lg);
-      box-shadow: var(--shadow-hard);
-      padding: 16px;
-      margin-bottom: 26px;
-    }
-
-    .location-row {
-      display: flex;
-      align-items: flex-start;
-      gap: 12px;
-    }
-
-    .location-icon {
-      width: 42px;
-      height: 42px;
-      min-width: 42px;
-      border-radius: 50%;
-      background-color: var(--teal);
-      color: var(--white);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      border: 2px solid var(--ink);
-    }
-
-    .location-info h3 {
-      font-size: 1rem;
-      font-weight: 800;
-      margin-bottom: 2px;
-    }
-
-    .location-info p {
-      font-size: 0.88rem;
-      color: #334155;
-      margin-bottom: 10px;
-    }
-
-    .location-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .btn-sm {
-      font-size: 0.8rem;
-      padding: 7px 12px;
-      border-radius: var(--radius-sm);
-      border: 2px solid var(--ink);
-      font-weight: 700;
-      background-color: var(--cream);
-      color: var(--ink);
-      box-shadow: 2px 2px 0 var(--ink);
-      cursor: pointer;
-    }
-
-    .btn-sm:active {
-      transform: translate(2px, 2px);
-      box-shadow: 0 0 0 var(--ink);
-    }
-
-    /* Kad Aktiviti (Boleh klik untuk lihat butiran) */
-    .activity-list {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      margin-bottom: 26px;
-    }
-
-    .activity-card {
-      background-color: var(--white);
-      border: var(--border-thick);
-      border-radius: var(--radius-md);
-      box-shadow: var(--shadow-hard);
-      overflow: hidden;
-    }
-
-    .activity-header {
-      width: 100%;
-      background: transparent;
-      border: none;
-      padding: 13px 14px;
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      text-align: left;
-      cursor: pointer;
-      font-family: inherit;
-      color: inherit;
-    }
-
-    .icon-circle {
-      width: 42px;
-      height: 42px;
-      min-width: 42px;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: var(--white);
-      border: 2px solid var(--ink);
-    }
-
-    .bg-teal { background-color: var(--teal); }
-    .bg-orange { background-color: var(--orange); }
-    .bg-green { background-color: var(--green); }
-
-    .activity-title-wrap {
-      flex: 1;
-    }
-
-    .activity-time {
-      display: inline-block;
-      font-size: 0.7rem;
-      font-weight: 800;
-      color: var(--teal-dark);
-      background-color: #e6f4f3;
-      padding: 2px 8px;
-      border-radius: 999px;
-      margin-bottom: 3px;
-    }
-
-    .activity-title-wrap h4 {
-      font-size: 0.95rem;
-      font-weight: 800;
-      line-height: 1.25;
-    }
-
-    .activity-title-wrap p {
-      font-size: 0.82rem;
-      color: #475569;
-      margin-top: 2px;
-    }
-
-    .chevron {
-      width: 24px;
-      height: 24px;
-      min-width: 24px;
-      border-radius: 50%;
-      border: 2px solid var(--ink);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background-color: var(--yellow);
-      transition: transform 0.2s ease;
-    }
-
-    .activity-card.open .chevron {
-      transform: rotate(180deg);
-    }
-
-    .activity-details {
-      display: none;
-      padding: 0 14px 14px 68px;
-      font-size: 0.85rem;
-      color: #1e293b;
-      border-top: 1.5px dashed #cbd5e1;
-      padding-top: 10px;
-    }
-
-    .activity-card.open .activity-details {
-      display: block;
-    }
-
-    /* Kad Komentar / Testimoni */
-    .quote-card {
-      background-color: var(--cream);
-      border: var(--border-thick);
-      border-radius: var(--radius-md);
-      box-shadow: var(--shadow-hard);
-      padding: 15px 16px;
-      margin-bottom: 28px;
-    }
-
-    .quote-text {
-      font-size: 0.92rem;
-      font-weight: 600;
-      color: var(--ink);
-      line-height: 1.45;
-      margin-bottom: 8px;
-    }
-
-    .quote-author {
-      font-size: 0.8rem;
-      font-weight: 800;
-      color: var(--teal);
-    }
-
-    /* Kotak Peringatan Penting */
-    .notice-box {
-      background-color: var(--teal-dark);
-      color: var(--white);
-      border: var(--border-thick);
-      border-radius: var(--radius-md);
-      padding: 14px 16px;
-      margin-bottom: 28px;
-      font-size: 0.85rem;
-    }
-
-    .notice-box strong {
-      color: var(--yellow);
-      display: block;
-      margin-bottom: 4px;
-      font-size: 0.9rem;
-    }
-
-    .notice-box ul {
-      padding-left: 18px;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-    }
-
-    /* Footer */
-    footer {
-      text-align: center;
-      font-size: 0.8rem;
-      font-weight: 600;
-      color: var(--ink);
-      padding: 20px 16px 90px;
-    }
-
-    /* Bar Butang Melekat di Bawah (Telefon Pintar) */
-    .sticky-cta {
-      position: fixed;
-      bottom: 0;
-      left: 0;
-      right: 0;
-      background-color: var(--yellow);
-      border-top: 3px solid var(--ink);
-      padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
-      z-index: 40;
-    }
-
-    .sticky-cta-inner {
-      max-width: 540px;
-      margin: 0 auto;
-    }
-
-    /* ==========================================================================
-       MODAL BORANG PENDAFTARAN
-       ========================================================================== */
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      background-color: rgba(20, 20, 20, 0.72);
-      z-index: 100;
-      display: none;
-      align-items: flex-end;
-      justify-content: center;
-      padding: 12px;
-    }
-
-    .modal-backdrop.active {
-      display: flex;
-    }
-
-    @media (min-width: 600px) {
-      .modal-backdrop {
-        align-items: center;
-      }
-    }
-
-    .modal-box {
-      width: 100%;
-      max-width: 480px;
-      max-height: 92vh;
-      overflow-y: auto;
-      background-color: var(--cream);
-      border: 3px solid var(--ink);
-      border-radius: 20px;
-      box-shadow: var(--shadow-hard-lg);
-      padding: 20px;
-      position: relative;
-    }
-
-    .modal-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 14px;
-      padding-bottom: 10px;
-      border-bottom: 2px solid var(--ink);
-    }
-
-    .modal-header h3 {
-      font-size: 1.2rem;
-      font-weight: 800;
-    }
-
-    .close-btn {
-      width: 34px;
-      height: 34px;
-      border-radius: 50%;
-      border: 2px solid var(--ink);
-      background-color: var(--yellow);
-      color: var(--ink);
-      font-size: 1.2rem;
-      font-weight: 800;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      cursor: pointer;
-    }
-
-    .form-group {
-      margin-bottom: 14px;
-    }
-
-    .form-group label {
-      display: block;
-      font-size: 0.85rem;
-      font-weight: 800;
-      margin-bottom: 5px;
-    }
-
-    .form-control {
-      width: 100%;
-      font-family: inherit;
-      font-size: 0.95rem;
-      padding: 10px 12px;
-      border: 2px solid var(--ink);
-      border-radius: var(--radius-sm);
-      background-color: var(--white);
-      color: var(--ink);
-    }
-
-    .form-control:focus {
-      outline: 3px solid var(--yellow);
-    }
-
-    .radio-group {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 8px;
-    }
-
-    .radio-option {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      background-color: var(--white);
-      border: 2px solid var(--ink);
-      border-radius: var(--radius-sm);
-      padding: 10px;
-      font-size: 0.85rem;
-      font-weight: 700;
-      cursor: pointer;
-    }
-
-    .checkbox-row {
-      display: flex;
-      align-items: flex-start;
-      gap: 10px;
-      font-size: 0.82rem;
-      font-weight: 600;
-      background-color: #e6f4f3;
-      border: 1.5px solid var(--ink);
-      border-radius: var(--radius-sm);
-      padding: 10px;
-    }
-
-    .checkbox-row input {
-      width: 18px;
-      height: 18px;
-      margin-top: 2px;
-      accent-color: var(--teal);
-    }
-
-    /* Paparan Slip Pengesahan */
-    .success-state {
-      display: none;
-      text-align: center;
-      padding: 10px 0 4px;
-    }
-
-    .success-state.active {
-      display: block;
-    }
-
-    .success-icon {
-      width: 60px;
-      height: 60px;
-      border-radius: 50%;
-      background-color: var(--green);
-      color: var(--white);
-      border: 3px solid var(--ink);
-      box-shadow: 3px 3px 0 var(--ink);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin: 0 auto 14px;
-    }
-
-    .slip-box {
-      background-color: var(--white);
-      border: 2px dashed var(--ink);
-      border-radius: var(--radius-md);
-      padding: 14px;
-      text-align: left;
-      font-size: 0.86rem;
-      margin: 14px 0 18px;
-    }
-
-    .slip-box p + p {
-      margin-top: 5px;
-    }
-
-    /* Notifikasi Toast Ringkas */
-    .toast {
-      position: fixed;
-      top: 16px;
-      left: 50%;
-      transform: translateX(-50%) translateY(-100px);
-      background-color: var(--ink);
-      color: var(--yellow);
-      border: 2px solid var(--yellow);
-      border-radius: 999px;
-      padding: 10px 18px;
-      font-size: 0.85rem;
-      font-weight: 700;
-      z-index: 200;
-      transition: transform 0.25s ease;
-      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
-      white-space: nowrap;
-    }
-
-    .toast.show {
-      transform: translateX(-50%) translateY(0);
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Makmal Salad Chef Pro</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="color-scheme" content="only light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap">
+<script src="https://nazatulainiabdmajid.github.io/DidikARealiti_AI/ai-adaptif.js"></script>
+<style>
+/* Susun atur: bar fasa Kolb melekat di atas; setiap fasa satu panel; makmal kanvas di tengah. Warna fasa ikut kitaran Kolb. */
+:root{
+  color-scheme: only light;
+  --paper:#F4F6F1; --card:#FFFFFF; --ink:#1B2430; --muted:#5B6675; --line:#D9DED3; --soft:#ECEFE7;
+  --ce:#D9480F; --ce-soft:#FFE8DC; --ro:#6741D9; --ro-soft:#ECE5FF; --ac:#1864AB; --ac-soft:#E1EEFB; --ae:#2B8A3E; --ae-soft:#E3F4E6;
+  --ar:#0B7285; --ai:#C2255C; --ps:#B35C00;
+  --ok:#2B8A3E; --bad:#C92A2A;
+  --f-d:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif; --f-b:"Atkinson Hyperlegible","Segoe UI",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{background:var(--paper);color:var(--ink)}
+body{margin:0;font-family:var(--f-b);font-size:16.5px;line-height:1.55;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--card)}
+.wrap{max-width:1040px;margin:0 auto}
+h1,h2,h3{font-family:var(--f-d);margin:0;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(28px,5vw,42px);font-weight:800} h2{font-size:clamp(22px,3.4vw,28px);font-weight:800} h3{font-size:18px;font-weight:600}
+p{margin:0} .muted{color:var(--muted)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--card);border-bottom:1px solid var(--line);margin-inline:calc(-1*max(16px,env(safe-area-inset-left,0px)));padding:8px max(16px,env(safe-area-inset-right,0px)) 8px max(16px,env(safe-area-inset-left,0px))}
+.top .wrap{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.brand{font-family:var(--f-d);font-weight:800;margin-right:auto}
+.ph{display:flex;gap:6px;flex-wrap:wrap}
+.phb{border:2px solid var(--line);background:var(--card);border-radius:999px;padding:4px 12px 4px 5px;display:flex;gap:6px;align-items:center;font-size:14px;font-weight:700;color:var(--ink)}
+.phb .n{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:12.5px}
+.phb[data-p="0"] .n{background:var(--ce)}.phb[data-p="1"] .n{background:var(--ro)}.phb[data-p="2"] .n{background:var(--ac)}.phb[data-p="3"] .n{background:var(--ae)}
+.phb[aria-current="true"]{border-color:var(--ink)}
+.phb.done::after{content:"✓";color:var(--ok);font-weight:800}
+@media (max-width:520px){.brand{display:none}.phb{padding:3px 9px 3px 4px;font-size:13px}.phb .n{width:19px;height:19px}.lensbtn{padding:3px 9px;font-size:13px}}
+.stars{font-weight:800;color:var(--ps);font-variant-numeric:tabular-nums}
+.lensbtn{border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:4px 12px;font-size:14px;font-weight:700;color:var(--ink)}
+.lensbtn[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+
+main{padding-block:22px 40px;display:flex;flex-direction:column;gap:18px}
+.hero{display:flex;flex-direction:column;gap:8px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:14px;border-top:6px solid var(--c,var(--ink))}
+.panel[data-p="0"]{--c:var(--ce);--cs:var(--ce-soft)}.panel[data-p="1"]{--c:var(--ro);--cs:var(--ro-soft)}.panel[data-p="2"]{--c:var(--ac);--cs:var(--ac-soft)}.panel[data-p="3"]{--c:var(--ae);--cs:var(--ae-soft)}
+.eyebrow{font-size:12.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--c)}
+.lens{display:none;flex-wrap:wrap;gap:6px}
+.lens-on .lens{display:flex}
+.tag{font-size:13px;font-weight:700;border-radius:8px;padding:3px 9px;border:1.5px dashed;background:#fff}
+.tag.ar{color:var(--ar);border-color:var(--ar)}.tag.ai{color:var(--ai);border-color:var(--ai)}.tag.ps{color:var(--ps);border-color:var(--ps)}
+.guide{display:flex;gap:12px;align-items:flex-start;background:var(--cs,var(--soft));border-radius:14px;padding:12px 14px}
+.guide .av{flex:none;width:46px;height:46px;border-radius:50%;background:var(--c,var(--ink));color:#fff;display:grid;place-items:center;font-family:var(--f-d);font-weight:800;font-size:18px}
+.guide p{font-size:16px}
+.guide b.who{display:block;font-size:13px;color:var(--muted);font-weight:700}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.btn{border:0;border-radius:12px;padding:10px 18px;font-weight:700;background:var(--c,var(--ink));color:#fff}
+.btn.ghost{background:var(--card);color:var(--ink);border:1.5px solid var(--line)}
+.btn.sm{padding:6px 12px;font-size:14.5px}
+.btn.big{font-size:19px;padding:14px 26px;border-radius:16px}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.chip{border:2px solid var(--line);background:#fff;border-radius:999px;padding:4px 12px;font-weight:700;font-size:14.5px;color:var(--ink)}
+.chip[aria-pressed="true"]{border-color:var(--c);background:var(--cs)}
+
+.missions{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px}
+.mis{border:2px solid var(--line);border-radius:12px;padding:8px 12px;font-size:15px;background:#fff}
+.mis.cur{border-color:var(--ce);background:var(--ce-soft)}
+.mis.done{border-color:var(--ok);background:#E3F4E6}
+.mis b{display:block;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.fb{border-radius:10px;padding:9px 12px;font-size:15.5px}
+.fb.ok{background:#E3F4E6;color:var(--ok)}.fb.bad{background:#FFE3E3;color:var(--bad)}.fb.info{background:var(--soft)}
+
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:14.5px;font-variant-numeric:tabular-nums}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left}
+th{font-family:var(--f-d);font-size:13.5px;background:var(--soft)}
+tr.sel td{background:var(--cs)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:760px){.grid2{grid-template-columns:1fr}}
+.card{border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:10px;min-width:0;background:#fff}
+.opts{display:flex;gap:8px;flex-wrap:wrap}
+.opt{border:2px solid var(--line);background:#fff;border-radius:10px;padding:6px 14px;color:var(--ink)}
+.opt.right{border-color:var(--ok);background:#E3F4E6}.opt.wrong{border-color:var(--bad);background:#FFE3E3}
+textarea,input[type=number]{font:inherit;width:100%;border:1.5px solid var(--line);border-radius:10px;padding:8px 10px;background:#fff;color:var(--ink)}
+textarea{min-height:70px;resize:vertical}
+.sliders{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.sliders label{display:flex;flex-direction:column;gap:2px;font-weight:700;font-size:14.5px}
+.chal{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:8px}
+.chal button{text-align:left;border:2px solid var(--line);background:#fff;border-radius:12px;padding:10px 12px;color:var(--ink);display:flex;flex-direction:column;gap:2px}
+.chal button[aria-pressed="true"]{border-color:var(--ae);background:var(--ae-soft)}
+.chal button small{color:var(--muted);font-size:13.5px}
+.chal button.done{border-color:var(--ok)}
+.chal button.done b::after{content:" ✓";color:var(--ok)}
+.evidence{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.evidence div{border-radius:12px;background:var(--soft);padding:10px;text-align:center}
+.evidence b{display:block;font-family:var(--f-d);font-size:26px}
+.mic{border:2px solid var(--ai);color:var(--ai);background:#fff;border-radius:999px;padding:6px 14px;font-weight:700}
+.mic.on{background:var(--ai);color:#fff}
+.toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom,0px));transform:translateX(-50%) translateY(20px);background:var(--ink);color:#fff;padding:10px 18px;border-radius:12px;font-weight:700;opacity:0;transition:all .3s;z-index:50;max-width:90vw;text-align:center}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+.sd{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border-radius:6px;padding:1px 7px;margin-right:4px;color:#fff;vertical-align:2px}.sd-pencetus{background:#D9480F}.sd-peringatan{background:#6741D9}.sd-cadangan{background:#1864AB}.sd-pujian{background:#2B8A3E}.sd-ganjaran{background:#B35C00}#badges{cursor:pointer}.mode2{display:flex;gap:10px;flex-wrap:wrap}.mode2 .btn{flex:1 1 240px;justify-content:center}.sd-ai{background:#E5F3F6;color:#0B7285;border-color:#0B7285}
+.mpanel{display:flex!important;flex-direction:column;gap:8px}.mcur{border:2.5px solid var(--ce);background:var(--ce-soft);border-radius:14px;padding:12px 14px;display:flex;flex-direction:column;gap:6px;align-items:flex-start}.mcur.isdone,.mcur.all{border-color:var(--ok);background:#E3F4E6}.mlab{font-size:12.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}.mcur .mt{font-size:18px}.mcur p{margin:0;font-size:15.5px}.mdots{display:flex;gap:6px;align-items:center;flex-wrap:wrap}.mdots button{font:inherit;font-weight:800;font-size:14px;min-width:44px;min-height:36px;border-radius:999px;border:2px solid var(--line);background:#fff;cursor:pointer}.mdots button.done{border-color:var(--ok);background:#E3F4E6}.mdots button.on{outline:3px solid var(--ce);outline-offset:1px}.mdots span{font-size:14px;color:var(--muted);margin-left:4px}
+
+.garden{position:relative;height:400px;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:linear-gradient(#FFF8EB 0%,#F4FCE3 70%,#E9ECEF 70%);touch-action:none;user-select:none}
+.garden video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scaleX(-1);opacity:.9}
+.garden svg.plant{position:absolute;left:50%;bottom:8%;transform:translateX(-50%);height:72%;width:auto;pointer-events:none}
+.garden canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
+.tok{position:absolute;left:0;top:0;z-index:4;display:flex;flex-direction:column;align-items:center;gap:0;padding:6px 10px;border-radius:14px;background:#fff;border:2px solid var(--line);box-shadow:0 4px 12px rgba(27,36,48,.12);font-weight:700;font-size:12.5px;cursor:grab;will-change:transform;text-align:center;line-height:1.2;max-width:118px}
+.tok .e{font-size:26px;line-height:1.1}
+.tok.held{cursor:grabbing;border-color:var(--ce);box-shadow:0 8px 20px rgba(217,72,15,.3);z-index:6}
+.leafbox{position:absolute;z-index:3;border:3px dashed rgba(43,138,62,.65);border-radius:50%;pointer-events:none;transition:background .3s,border-color .3s}
+.leafbox.hot{border-color:var(--ce);background:rgba(217,72,15,.08)}
+.garden.real .plant{visibility:hidden}.garden.real video{opacity:1}.garden.real .leafbox{border-color:#fff;border-width:4px;box-shadow:0 0 0 3px rgba(43,138,62,.8)}
+.leafbox.glow{background:rgba(255,224,102,.35);border-color:#F59F00}
+.inleaf{display:flex;gap:6px;flex-wrap:wrap;align-items:center;min-height:36px}
+.inleaf span{border:1.5px solid var(--line);border-radius:999px;padding:2px 10px;background:#fff;font-weight:700;font-size:14px}
+.eqn{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;font-family:var(--f-d);font-weight:800;font-size:clamp(15px,2.4vw,20px);padding:12px;border-radius:12px;background:var(--cs)}
+.eqn .t{background:#fff;border:2px solid var(--line);border-radius:12px;padding:6px 12px;text-align:center}
+.eqn .t.miss{border-color:var(--bad);background:#FFE3E3;text-decoration:line-through}
+.eqn .t.have{border-color:var(--ok);background:#E3F4E6}
+.eqn .arrow{display:flex;flex-direction:column;align-items:center;font-size:13px;font-family:var(--f-b);font-weight:700;color:var(--muted)}
+.eqn .arrow b{font-size:24px;color:var(--ink)}
+.scene{display:flex;gap:12px;align-items:center;flex-wrap:wrap;background:var(--soft);border-radius:12px;padding:12px}
+.scene .big{font-size:42px}
+
+.credit{max-width:1100px;margin:28px auto 0;padding:18px 16px 26px;border-top:1.5px solid var(--line,#D9DED3);text-align:center;font-size:13.5px;line-height:1.55;color:var(--muted,#5C6670)}
+.credit p{margin:2px 0}.credit b{color:var(--ink,#1B2430)}
+.credit a{color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.credit .logos{display:flex;gap:18px;justify-content:center;align-items:center;margin-bottom:8px}
+.credit .logos img{height:46px;width:auto;object-fit:contain}
+.credit .lic{font-size:12.5px}
+.bAR{color:#D9480F}.bAI{color:#1864AB}
+.home{display:inline-flex;align-items:center;gap:4px;font-weight:800;font-size:14.5px;text-decoration:none;color:var(--ink);border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:5px 12px;white-space:nowrap;cursor:pointer;font-family:inherit}
+.home.warn{border-color:#C92A2A;color:#C92A2A;background:#FFF5F5}
+.home:hover,.home:focus-visible{border-color:var(--ink)}
+.pnav{display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between;align-items:center;border-top:1.5px dashed var(--line);margin-top:6px;padding-top:14px}
+.pnav .btn{flex:0 1 auto}
+.pnav .sp{flex:1}
+</style>
 </head>
 <body>
+<div class="top"><div class="wrap">
+  <a class="home" href="contoh.html" title="Kembali ke menu contoh">🏠 Menu</a>
+  <button class="home" id="resetAll" type="button" data-key="makmal-salad-v1" title="Padam kemajuan dan mula semula">🔄 Mula semula</button>
+  <span class="brand">Makmal Salad Chef Pro</span>
+  <nav class="ph" aria-label="Fasa Kolb">
+    <button class="phb" data-p="0" aria-current="true"><span class="n">1</span>Alami</button>
+    <button class="phb" data-p="1"><span class="n">2</span>Renung</button>
+    <button class="phb" data-p="2"><span class="n">3</span>Faham</button>
+    <button class="phb" data-p="3"><span class="n">4</span>Cuba</button>
+  </nav>
+  <span class="stars" id="stars">★ 0</span>
+  <span class="stars" id="badges" title="Lencana">🏅 0</span>
+</div></div>
 
-  <!-- Notifikasi Toast -->
-  <div id="toast" class="toast" role="status" aria-live="polite">Berjaya!</div>
-
-  <!-- ==================== HERO SECTION ==================== -->
+<main class="wrap" id="app">
   <header class="hero">
-    <div class="container">
-      <div class="top-bar">
-        <span class="badge">SKM 2 &bull; Pengeluaran Makanan</span>
-        <button type="button" class="hero-quick-btn" id="btnScrollInfo">Info Program</button>
-      </div>
-
-      <h1 class="hero-title">Lawatan Industri<br>Kilang Nestlé Rembau</h1>
-      <p class="hero-subtitle">
-        Pendedahan sebenar untuk murid dan ibu bapa mengenai operasi moden, kawalan kualiti serta keselamatan makanan di industri pengeluaran makanan.
-      </p>
-
-      <div class="hero-actions">
-        <button type="button" class="btn btn-primary" data-open-modal>
-          Daftar kehadiran
-        </button>
-        <button type="button" class="btn btn-secondary" id="btnScrollAktiviti">
-          Lihat atur cara
-        </button>
-      </div>
-    </div>
-
-    <!-- Ilustrasi SVG Geometri Asal: Kilang Pengeluaran Makanan -->
-    <svg class="hero-illustration" viewBox="0 0 540 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <!-- Matahari / Lencana Bulat -->
-      <circle cx="458" cy="40" r="24" fill="#F5D042"/>
-      <!-- Bangunan Kilang Kiri -->
-      <path d="M26 116V68L72 48V68L118 48V116H26Z" fill="#08534F" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round"/>
-      <rect x="44" y="80" width="18" height="18" fill="#F5D042"/>
-      <rect x="80" y="80" width="18" height="18" fill="#F5D042"/>
-      <!-- Bangunan Pengeluaran Utama -->
-      <rect x="142" y="42" width="196" height="74" fill="#08534F" stroke="#FFFFFF" stroke-width="3"/>
-      <rect x="164" y="20" width="24" height="22" fill="#08534F" stroke="#FFFFFF" stroke-width="3"/>
-      <rect x="218" y="68" width="44" height="48" fill="#F5D042"/>
-      <rect x="164" y="58" width="24" height="20" fill="#F5D042"/>
-      <rect x="288" y="58" width="24" height="20" fill="#F5D042"/>
-      <!-- Tangki Silo Makanan -->
-      <path d="M366 116V64C366 50 408 50 408 64V116H366Z" fill="#3CA35B" stroke="#FFFFFF" stroke-width="3"/>
-      <path d="M418 116V74C418 62 454 62 454 74V116H418Z" fill="#E05A33" stroke="#FFFFFF" stroke-width="3"/>
-      <!-- Garisan Tanah -->
-      <rect x="0" y="114" width="540" height="8" fill="#141414"/>
-    </svg>
+    <span class="muted" style="font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:13px">Penyediaan Makanan · Tingkatan 4 · Produce Salads (C09)</span>
+    <h1>Bagaimana menyediakan hidangan salad yang berkualiti?</h1>
+    <p class="muted">Main dahulu, fikir kemudian. Aplikasi ini membawa kamu melalui empat fasa: alami, renung, faham dan cuba.</p>
   </header>
 
-  <!-- ==================== KANDUNGAN UTAMA ==================== -->
-  <main class="container">
-
-    <!-- 3 Kotak Ringkasan Tarikh, Hari & Lokasi -->
-    <section id="infoProgram" aria-label="Ringkasan tarikh dan tempat">
-      <div class="info-grid">
-        <div class="info-box">
-          <div class="val">Selasa</div>
-          <div class="lbl">Hari Lawatan</div>
-        </div>
-        <div class="info-box">
-          <div class="val">2.2.2027</div>
-          <div class="lbl">Tarikh Rasmi</div>
-        </div>
-        <div class="info-box">
-          <div class="val">Rembau</div>
-          <div class="lbl">Kilang Nestlé</div>
-        </div>
+  <section class="panel" data-p="0" id="p0">
+    <span class="eyebrow">Fasa 1 · Alami (pengalaman konkrit)</span>
+    <div class="guide"><span class="av">CM</span><p><b class="who">Chef Muda Maya</b><span id="g0">Selamat datang ke dapur salad! Bahan dan komponen penyediaan sedang terapung di skrin. Seret bahan yang betul ke dalam mangkuk sasaran, kemudian tekan "Uji mangkuk".</span></p></div>
+    <div class="row">
+      <div class="mode2">
+        <button class="btn big" id="startBtn">✋ Mula: seret dengan jari / tetikus</button>
+        <button class="btn big" style="--c:var(--ar)" id="camBtn">📷 Mula: kamera + gerak tangan</button>
       </div>
-
-      <!-- Kad Lokasi & Tindakan -->
-      <div class="location-card">
-        <div class="location-row">
-          <div class="location-icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-              <circle cx="12" cy="10" r="3"></circle>
-            </svg>
-          </div>
-          <div class="location-info">
-            <h3>Kilang Nestlé Rembau</h3>
-            <p>Kawasan Perindustrian Chembong, Rembau, Negeri Sembilan. Berkumpul di sekolah jam 7.30 pagi.</p>
-            <div class="location-actions">
-              <button type="button" class="btn-sm" id="btnCopyAlamat">Salin alamat</button>
-              <button type="button" class="btn-sm" id="btnSimpanTarikh">Salin info tarikh</button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Seksyen Atur Cara / Aktiviti -->
-    <section id="seksyenAktiviti">
-      <h2 class="section-heading">
-        Atur Cara Aktiviti
-        <span class="section-tag">Ketik untuk butiran</span>
-      </h2>
-
-      <div class="activity-list">
-        <!-- Aktiviti 1 -->
-        <div class="activity-card open">
-          <button type="button" class="activity-header" aria-expanded="true">
-            <div class="icon-circle bg-teal">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-              </svg>
-            </div>
-            <div class="activity-title-wrap">
-              <span class="activity-time">8.30 Pagi</span>
-              <h4>Taklimat Keselamatan &amp; Kebersihan</h4>
-              <p>Piawaian halal dan kebersihan makanan (GMP).</p>
-            </div>
-            <span class="chevron">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
-            </span>
-          </button>
-          <div class="activity-details">
-            Murid dan ibu bapa akan diberi taklimat mengenai pemakaian pelindung diri (PPE), peraturan zon makanan bersih, serta prosedur keselamatan sepanjang berada di dalam kawasan kilang.
-          </div>
-        </div>
-
-        <!-- Aktiviti 2 -->
-        <div class="activity-card">
-          <button type="button" class="activity-header" aria-expanded="false">
-            <div class="icon-circle bg-orange">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
-                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
-              </svg>
-            </div>
-            <div class="activity-title-wrap">
-              <span class="activity-time">9.30 Pagi</span>
-              <h4>Lawatan Barisan Pengeluaran</h4>
-              <p>Melihat proses pembuatan &amp; pembungkusan.</p>
-            </div>
-            <span class="chevron">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
-            </span>
-          </button>
-          <div class="activity-details">
-            Tinjauan berpandu melalui galeri khas untuk melihat bagaimana bahan mentah diproses secara automatik sehingga menjadi produk siap yang sedia dipasarkan.
-          </div>
-        </div>
-
-        <!-- Aktiviti 3 -->
-        <div class="activity-card">
-          <button type="button" class="activity-header" aria-expanded="false">
-            <div class="icon-circle bg-green">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
-              </svg>
-            </div>
-            <div class="activity-title-wrap">
-              <span class="activity-time">11.00 Pagi</span>
-              <h4>Sesi Soal Jawab &amp; Kerjaya</h4>
-              <p>Berkongsi pengalaman bersama pasukan teknikal.</p>
-            </div>
-            <span class="chevron">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
-            </span>
-          </button>
-          <div class="activity-details">
-            Ruang interaksi untuk murid dan ibu bapa bertanyakan tentang laluan kemahiran SKM dalam bidang pemprosesan makanan, kawalan kualiti dan peluang kerja masa depan.
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Komentar Ibu Bapa -->
-    <section aria-label="Komentar">
-      <h2 class="section-heading">Komentar Ibu Bapa</h2>
-      <div class="quote-card">
-        <p class="quote-text">
-          “Lawatan industri sebegini sangat bermanfaat supaya anak-anak nampak sendiri standard tinggi dalam pengeluaran makanan moden serta disiplin kerja sebenar.”
-        </p>
-        <div class="quote-author">— Pn. Aminah binti Ismail, Wakil Ibu Bapa</div>
-      </div>
-    </section>
-
-    <!-- Peringatan Pakaian & Persediaan -->
-    <section class="notice-box">
-      <strong>Peringatan untuk Peserta</strong>
-      <ul>
-        <li>Pakai pakaian sukan / uniform kemas dan kasut bertutup penuh.</li>
-        <li>Sila bawa botol air sendiri dan patuhi arahan guru pengiring.</li>
-        <li>Pendaftaran kehadiran awal memudahkan pengurusan bas dan pas pelawat.</li>
-      </ul>
-    </section>
-
-    <!-- Butang Utama Bawah -->
-    <button type="button" class="btn btn-primary btn-full" data-open-modal>
-      Daftar kehadiran
-    </button>
-
-  </main>
-
-  <footer>
-    <p>Program Lawatan Industri SKM 2 &bull; Selasa, 2 Februari 2027</p>
-    <p>Kilang Nestlé Rembau, Negeri Sembilan</p>
-  </footer>
-
-  <!-- Bar Butang Melekat di Bawah Skrin -->
-  <div class="sticky-cta">
-    <div class="sticky-cta-inner">
-      <button type="button" class="btn btn-primary btn-full" data-open-modal>
-        Daftar kehadiran
-      </button>
+      <span class="muted" id="camStat" style="font-size:14.5px"></span>
     </div>
-  </div>
+    <div class="missions" id="missions"></div>
+    <div class="garden" id="garden">
+      <video id="vid" playsinline muted hidden></video>
+      <svg class="plant" viewBox="0 0 320 280" aria-hidden="true">
+        <ellipse cx="160" cy="145" rx="125" ry="70" fill="#FFFFFF" stroke="#2B8A3E" stroke-width="5"/>
+        <path d="M35 145 C35 235 80 262 160 262 C240 262 285 235 285 145 Z" fill="#F1F3F5" stroke="#2B8A3E" stroke-width="5"/>
+        <ellipse cx="160" cy="145" rx="108" ry="54" fill="#EBFBEE" stroke="#69DB7C" stroke-width="2.5" stroke-dasharray="8 6"/>
+      </svg>
+      <div class="leafbox" id="leafbox"></div>
+      <div id="toks"></div>
+      <canvas id="fx"></canvas>
+    </div>
+    <div class="row" id="realRow" hidden>
+      <button class="btn ghost sm" id="realBtn" aria-pressed="false">🥗 Guna mangkuk sebenar</button>
+      <span class="muted" id="realTip" style="font-size:14.5px">Letak mangkuk sebenar di hadapan kamera supaya berada dalam bulatan putus-putus.</span>
+    </div>
+    <div class="row" style="justify-content:space-between">
+      <div class="inleaf" id="inleaf"><span class="muted" style="border:0;background:none">Dalam mangkuk: kosong</span></div>
+      <div class="row"><button class="btn" id="testBtn">Uji mangkuk</button><button class="btn ghost sm" id="emptyBtn">Kosongkan mangkuk</button></div>
+    </div>
+    <p class="muted" style="font-size:14.5px">Seret bahan dengan jari atau tetikus ke kawasan bergaris pada mangkuk salad. Dengan kamera: cubit (ibu jari + telunjuk) untuk memegang, buka jari untuk melepaskan.</p>
+    <div id="fb0"></div>
+  </section>
 
-  <!-- ==================== MODAL PENDAFTARAN ==================== -->
-  <div id="modalDaftar" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-    <div class="modal-box">
-      <div class="modal-header">
-        <h3 id="modalTitle">Borang Daftar Kehadiran</h3>
-        <button type="button" class="close-btn" id="btnCloseModal" aria-label="Tutup borang">&times;</button>
-      </div>
+  <section class="panel" data-p="1" id="p1" hidden>
+    <span class="eyebrow">Fasa 2 · Renung (pemerhatian reflektif)</span>
+    <div class="guide"><span class="av">CM</span><p><b class="who">Chef Muda Maya</b>Setiap kali kamu menguji mangkuk salad, keputusannya dicatat. Lihat semula log percubaan kamu dan kenal pasti komponen yang sentiasa ada apabila berjaya.</p></div>
+    <div class="card">
+      <h3>Log percubaan kamu</h3>
+      <div class="tbl"><table><thead><tr><th>#</th><th>Bahan Utama</th><th>Proses / Kualiti</th><th>Penyimpanan</th><th>Pilihan Lain</th><th>Hasil</th></tr></thead><tbody id="logBody"></tbody></table></div>
+    </div>
+    <div class="card" id="roQ"></div>
+    <div class="card">
+      <h3>Apa yang berubah dalam percubaan kamu?</h3>
+      <textarea id="roText" placeholder="Tulis atau tekan butang mikrofon dan bercakap."></textarea>
+      <div class="row"><button class="mic" id="roMic">🎤 Cakap</button><button class="btn sm" id="roCheck">Semak refleksi</button><span class="muted" id="roMicStat" style="font-size:14px"></span></div>
+      <div id="roTxtFb"></div>
+    </div>
+    <div class="row"><button class="btn" data-go="2">Teruskan ke Faham</button></div>
+  </section>
 
-      <!-- Borang Pendaftaran -->
-      <form id="formDaftar">
-        <div class="form-group">
-          <label for="namaPeserta">Nama Penuh Murid / Peserta</label>
-          <input type="text" id="namaPeserta" class="form-control" placeholder="Contoh: Ahmad bin Razak" required>
-        </div>
+  <section class="panel" data-p="2" id="p2" hidden>
+    <span class="eyebrow">Fasa 3 · Faham (konsep abstrak)</span>
+    <div class="guide"><span class="av">CM</span><p><b class="who">Chef Muda Maya</b>Apa yang kamu terokai tadi merangkumi <b>Klasifikasi & Jenis Bahan Salad</b>, <b>Teknik Pengukuran (Heaping)</b>, dan <b>Prosedur Penyediaan, Kualiti & Penyimpanan Salad</b>.</p></div>
+    <div class="eqn" id="eqn"></div>
+    <p>Istilah penting: <b>Salad bijirin (<i>Grain salad</i>)</b> ialah campuran sayuran dan bijirin (beras, gandum, barli, jagung, oat, <i>quino</i>). <b><i>Heaping</i></b> ialah istilah menyukat bahan kering supaya bertumpuk di atas rim cawan pengukur atau sudu. <b><i>Overdressing</i></b> perlu dielakkan kerana menghapuskan keunikan rasa dan tekstur bahan.</p>
+    <div class="card">
+      <h3>Percubaan kamu, dalam bentuk konsep</h3>
+      <div class="opts" id="mapPick"></div>
+      <p id="mapNote"></p>
+    </div>
+    <div class="card">
+      <h3>Terangkan dengan suara sendiri</h3>
+      <p class="muted">Mengapakah <i>overdressing</i> perlu dielakkan dan apakah maksud <i>heaping</i>?</p>
+      <textarea id="acText" placeholder="Tekan mikrofon dan terangkan, atau taip di sini."></textarea>
+      <div class="row"><button class="mic" id="acMic">🎤 Cakap</button><button class="btn sm" id="acCheck">Semak penerangan</button><span class="muted" id="acMicStat" style="font-size:14px"></span></div>
+      <div id="acFb"></div>
+    </div>
+    <div class="card">
+      <h3>Uji kefahaman (Kuiz AI Adaptif)</h3>
+      <div id="kuizSalad"></div>
+    </div>
+    <div class="row"><button class="btn" data-go="3">Teruskan ke Cuba</button></div>
+  </section>
 
-        <div class="form-group">
-          <label>Kategori Kehadiran</label>
-          <div class="radio-group">
-            <label class="radio-option">
-              <input type="radio" name="kategori" value="Murid SKM 2" checked>
-              Murid SKM 2
-            </label>
-            <label class="radio-option">
-              <input type="radio" name="kategori" value="Ibu Bapa / Penjaga">
-              Ibu Bapa / Penjaga
-            </label>
-          </div>
-        </div>
-
-        <div class="form-group">
-          <label for="noTelefon">No. Telefon untuk Dihubungi (WhatsApp)</label>
-          <input type="tel" id="noTelefon" class="form-control" placeholder="Contoh: 012-3456789" required>
-        </div>
-
-        <div class="form-group">
-          <label for="catatan">Catatan Tambahan (Pilihan)</label>
-          <input type="text" id="catatan" class="form-control" placeholder="Alahan makanan / keperluan khas">
-        </div>
-
-        <div class="form-group">
-          <label class="checkbox-row">
-            <input type="checkbox" id="pengakuan" required>
-            <span>Saya mengesahkan maklumat di atas benar dan bersetuju mematuhi peraturan keselamatan di Kilang Nestlé Rembau pada 2.2.2027.</span>
-          </label>
-        </div>
-
-        <button type="submit" class="btn btn-primary btn-full">Hantar Pendaftaran</button>
-      </form>
-
-      <!-- Paparan Berjaya Daftar -->
-      <div id="successState" class="success-state">
-        <div class="success-icon">
-          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-            <polyline points="20 6 9 17 4 12"></polyline>
-          </svg>
-        </div>
-        <h3 style="font-size: 1.25rem; font-weight: 800;">Pendaftaran Direkodkan!</h3>
-        <p style="font-size: 0.88rem; color: #334155; margin-top: 4px;">
-          Terima kasih. Berikut adalah ringkasan kehadiran anda:
-        </p>
-
-        <div class="slip-box" id="slipRingkasan">
-          <!-- Diisi secara automatik melalui JavaScript -->
-        </div>
-
-        <button type="button" class="btn btn-secondary btn-full" id="btnDaftarLagi" style="margin-bottom: 8px;">
-          Daftar peserta lain
-        </button>
-        <button type="button" class="btn btn-primary btn-full" id="btnTutupSelesai">
-          Selesai
-        </button>
+  <section class="panel" data-p="3" id="p3" hidden>
+    <span class="eyebrow">Fasa 4 · Cuba (uji kaji aktif)</span>
+    <div class="guide"><span class="av">CM</span><p><b class="who">Chef Muda Maya</b>Kini situasi baharu dalam kehidupan sebenar di dapur. <b>Ramal dahulu</b>, kemudian uji. Jika ramalan kamu tepat, maknanya pengalaman tadi sudah menjadi kemahiran.</p></div>
+    <div class="chal" id="chalList"></div>
+    <div class="card">
+      <h3 id="cTitle"></h3>
+      <div class="scene"><span class="big" id="cIcon"></span><p id="cDesc" style="flex:1 1 240px"></p></div>
+      <div id="cAsk" class="sliders"></div>
+      <div class="row"><button class="btn" id="cTest">Uji</button></div>
+      <div id="cFb"></div>
+    </div>
+    <div class="card">
+      <h3>Bukti: pengalaman menjadi pengetahuan</h3>
+      <div class="evidence">
+        <div><b id="evDone">0/3</b>situasi selesai</div>
+        <div><b id="evAcc">–</b>ramalan tepat</div>
+        <div><b id="evTrials">0</b>percubaan dalam fasa Alami</div>
       </div>
     </div>
-  </div>
+  </section>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <!-- ==================== JAVASCRIPT INTERAKTIF ==================== -->
-  <script>
-    (function () {
-      const modal = document.getElementById('modalDaftar');
-      const form = document.getElementById('formDaftar');
-      const successState = document.getElementById('successState');
-      const slipRingkasan = document.getElementById('slipRingkasan');
-      const toast = document.getElementById('toast');
+<script>
+(function(){
+"use strict";
+const $=s=>document.querySelector(s),$$=s=>Array.from(document.querySelectorAll(s));
+const KEY="makmal-salad-v1";
+let S={};try{S=JSON.parse(localStorage.getItem(KEY)||"{}")||{};}catch(e){S={};}
+S.stars=S.stars||0;S.log=S.log||[];S.mis=S.mis||{};S.phase=S.phase||0;S.done=S.done||{};S.chal=S.chal||{};S.preds=S.preds||[];S.badges=S.badges||[];
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}};
+let tT;function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("show");clearTimeout(tT);tT=setTimeout(()=>e.classList.remove("show"),2600);}
+const PRAISE=["Hebat!","Syabas!","Bagus sekali!","Tepat!","Cemerlang!"];
+const pr=()=>PRAISE[Math.floor(Math.random()*PRAISE.length)];
+function star(n){S.stars+=n;save();$("#stars").textContent="★ "+S.stars;}
 
-      // Fungsi paparkan notifikasi ringkas (tanpa alert)
-      function showToast(message) {
-        toast.textContent = message;
-        toast.classList.add('show');
-        setTimeout(() => toast.classList.remove('show'), 2600);
-      }
+/* ===== Sokongan Dialog (Oinas-Kukkonen & Harjumaa, 2009) ===== */
+const SD_L={pencetus:"Pencetus",peringatan:"Peringatan",cadangan:"Cadangan",pujian:"Pujian",ganjaran:"Ganjaran"};
+const SD_IH=Object.getOwnPropertyDescriptor(Element.prototype,"innerHTML");
+const sdChip=t=>`<span class="sd sd-${t}">${SD_L[t]||"Cadangan"}</span> `;
+function sd(type,html){
+  const p=document.querySelector('.panel:not([hidden]) .guide p');if(!p)return;
+  let t=p.querySelector('span[id]');
+  if(!t){const who=p.querySelector('.who');const rest=[...p.childNodes].filter(n=>n!==who);t=document.createElement('span');t.id="sdg"+Math.random().toString(36).slice(2,7);rest.forEach(n=>t.appendChild(n));p.appendChild(t);}
+  const k=SD_L[type]?type:"cadangan";
+  SD_IH.set.call(t,sdChip(k)+html);
+}
+(function(){const g=document.getElementById("g0");if(!g)return;
+  Object.defineProperty(g,"innerHTML",{configurable:true,get(){return SD_IH.get.call(g);},set(v){v=String(v);SD_IH.set.call(g,v.startsWith('<span class="sd ')?v:sdChip("cadangan")+v);}});
+  Object.defineProperty(g,"textContent",{configurable:true,get(){return g.innerText;},set(v){SD_IH.set.call(g,sdChip("cadangan")+String(v).replace(/&/g,"&amp;").replace(/</g,"&lt;"));}});})();
 
-      // Fungsi salin teks selamat untuk pelbagai pelayar
-      function copyText(text, successMsg) {
-        const tempInput = document.createElement('textarea');
-        tempInput.value = text;
-        document.body.appendChild(tempInput);
-        tempInput.select();
-        try {
-          document.execCommand('copy');
-          showToast(successMsg);
-        } catch (err) {
-          showToast('Tidak dapat menyalin teks.');
-        }
-        document.body.removeChild(tempInput);
-      }
+function badgeUI(){const b=document.getElementById("badges");if(b)b.textContent="🏅 "+S.badges.length;}
+function award(name){if(S.badges.includes(name))return;S.badges.push(name);save();badgeUI();sd("ganjaran",`Tahniah! Kamu menerima lencana <b>${name}</b>.`);toast("🏅 Ganjaran: lencana "+name);}
+document.addEventListener("DOMContentLoaded",badgeUI);setTimeout(badgeUI,0);
+setTimeout(()=>{const b=document.getElementById("badges");if(b)b.onclick=()=>toast(S.badges.length?"Lencana kamu: "+S.badges.join(", "):"Belum ada lencana. Selesaikan misi untuk mendapatkannya.");},0);
 
-      // Buka modal pendaftaran
-      document.querySelectorAll('[data-open-modal]').forEach(btn => {
-        btn.addEventListener('click', () => {
-          modal.classList.add('active');
-          document.body.style.overflow = 'hidden';
-        });
-      });
+function sdIdle(getMsg){let last=Date.now(),sent=false;["pointerdown","keydown","input"].forEach(ev=>document.addEventListener(ev,()=>{last=Date.now();sent=false;},true));
+  setInterval(()=>{if(sent||document.hidden||Date.now()-last<25000)return;const m=getMsg();if(!m)return;sent=true;sd("peringatan",m);toast("Peringatan: "+m.replace(/<[^>]+>/g,""));},5000);}
 
-      // Tutup modal pendaftaran
-      function closeModal() {
-        modal.classList.remove('active');
-        document.body.style.overflow = '';
-      }
+function sdCheck(text,K,fbEl){
+  const t=(text||"").toLowerCase();
+  if(t.trim().length<8){fbEl.innerHTML='<div class="fb info">Tulis atau cakap satu atau dua ayat dahulu.</div>';sd("cadangan","Cuba terangkan dalam satu atau dua ayat.");return 0;}
+  const got=K.filter(([,re])=>re.test(t)).map(([k])=>k),miss=K.filter(([,re])=>!re.test(t)).map(([k])=>k),good=got.length>=Math.min(2,K.length);
+  fbEl.innerHTML=`<div class="fb ${good?"ok":"info"}">${good?"Bagus! ":""}Jawapan kamu menyentuh: <b>${got.join(", ")||"belum ada idea utama"}</b>.${miss.length?" Cuba kaitkan juga dengan: <b>"+miss.join(", ")+"</b>.":" Lengkap!"}</div>`;
+  if(good)sd("pujian",`Jawapan yang baik! Kamu menyebut ${got.join(", ")}.`);else sd("cadangan","Cuba kaitkan dengan: "+miss.join(", ")+".");
+  return got.length;
+}
+function sdTag(type){
+  const p=document.querySelector('.panel:not([hidden]) .guide p');if(!p)return;let t=p.querySelector('span[id]');
+  if(t){if(!t.querySelector('.sd'))SD_IH.set.call(t,sdChip(type)+SD_IH.get.call(t));return;}
+  const who=p.querySelector('.who');const rest=[...p.childNodes].filter(n=>n!==who);t=document.createElement('span');t.id="sdg"+Math.random().toString(36).slice(2,7);rest.forEach(n=>t.appendChild(n));p.appendChild(t);t.insertAdjacentHTML('afterbegin',sdChip(type));
+}
 
-      document.getElementById('btnCloseModal').addEventListener('click', closeModal);
-      document.getElementById('btnTutupSelesai').addEventListener('click', closeModal);
-      modal.addEventListener('click', (e) => {
-        if (e.target === modal) closeModal();
-      });
+let MSEL=null;
+function misUI(el,MIS,done,opt){
+  opt=opt||{};const n=MIS.filter(m=>done[m.id]).length;if(el._n!==n){el._n=n;MSEL=null;}
+  const cur=MIS.find(m=>!done[m.id]),f=MIS.find(m=>m.id===MSEL)||cur;let h;
+  if(!f)h=`<div class="mcur all"><span class="mlab">Semua ${MIS.length} misi selesai ✓</span><b>Tahniah! Teruskan ke fasa 2 Renung.</b><button class="btn ghost sm mreset" type="button">🔄 Mahu cuba lagi dari awal?</button></div>`;
+  else{const i=MIS.indexOf(f),st=opt.started&&opt.started();
+    h=`<div class="mcur ${done[f.id]?"isdone":""}"><span class="mlab">🎯 Misi ${i+1} daripada ${MIS.length}${done[f.id]?" · selesai ✓":f===cur?" · sekarang":""}</span><b class="mt">${f.t}</b>${f.h?`<p>💡 <b>Cara:</b> ${f.h}</p>`:""}${!st&&opt.start?`<button class="btn sm mgo">▶ Mula misi ini</button>`:""}</div>`;}
+  h+=`<div class="mdots" role="group" aria-label="Pilih misi">${MIS.map((m,i)=>`<button class="${done[m.id]?"done":""} ${f&&m.id===f.id?"on":""}" data-m="${m.id}" aria-label="Misi ${i+1}">${i+1}${done[m.id]?" ✓":""}</button>`).join("")}<span>${n}/${MIS.length} selesai</span></div>`;
+  el.innerHTML=h;el.classList.add("mpanel");
+  el.querySelectorAll("[data-m]").forEach(b=>b.onclick=()=>{MSEL=b.dataset.m;misUI(el,MIS,done,opt);});
+  const rs=el.querySelector(".mreset");if(rs)rs.onclick=()=>{if(window.resetApp){window.resetApp();rs.textContent="Tekan 🔄 di atas sekali lagi untuk sahkan";}};
+  const g=el.querySelector(".mgo");if(g)g.onclick=()=>{opt.start();misUI(el,MIS,done,opt);};
+}
 
-      // Butang tatal lancar
-      document.getElementById('btnScrollInfo').addEventListener('click', () => {
-        document.getElementById('infoProgram').scrollIntoView({ behavior: 'smooth' });
-      });
+$("#stars").textContent="★ "+S.stars;
+function go(p){
+  try{if(p!==0&&window.__handOff)window.__handOff();}catch(e){}
+  setTimeout(()=>sdTag(["pencetus","peringatan","cadangan","pencetus"][p]),0);
+  S.phase=p;save();
+  $$(".panel").forEach(x=>x.hidden=+x.dataset.p!==p);
+  $$(".phb").forEach(b=>b.setAttribute("aria-current",+b.dataset.p===p));
+  $$(".phb").forEach(b=>b.classList.toggle("done",!!S.done[b.dataset.p]));
+  window.scrollTo({top:0,behavior:"smooth"});
+  if(p===0){layout();if(G.toks.length&&!G.toks[0].w)build();}
+  if(p===1)renderRO();
+  if(p===2)renderAC();
+  if(p===3)renderAE();
+}
+$$(".phb").forEach(b=>b.onclick=()=>go(+b.dataset.p));
+$$("[data-go]").forEach(b=>b.onclick=()=>{S.done[S.phase]=true;go(+b.dataset.go);});
 
-      document.getElementById('btnScrollAktiviti').addEventListener('click', () => {
-        document.getElementById('seksyenAktiviti').scrollIntoView({ behavior: 'smooth' });
-      });
+/* ================= FASA 1: MAKMAL SALAD ================= */
+const ITEMS=[
+  {k:"sayur",e:"🥬",n:"Sayuran segar"},
+  {k:"bijirin",e:"🌾",n:"Bijirin (oat/quino)"},
+  {k:"basuh",e:"🧼",n:"Periksa, basuh & keringkan"},
+  {k:"light",e:"🫙",n:"Light dressing / on the side"},
+  {k:"simpan",e:"🧻",n:"Bekas + tuala kertas"},
+  {k:"over",e:"🫗",n:"Overdressing"},
+  {k:"gelatin",e:"🍮",n:"Salad gelatin"},
+  {k:"jeruk",e:"🥒",n:"Makanan jeruk"}
+];
+const NAME=Object.fromEntries(ITEMS.map(i=>[i.k,i.n]));
+const garden=$("#garden"),fx=$("#fx"),fctx=fx.getContext("2d");
+const G={toks:[],held:null,leaf:new Set(),parts:[],glow:0};
+let started=false;
 
-      // Butang salin alamat & info tarikh
-      document.getElementById('btnCopyAlamat').addEventListener('click', () => {
-        copyText(
-          'Kilang Nestlé Rembau, Kawasan Perindustrian Chembong, Rembau, Negeri Sembilan',
-          'Alamat kilang berjaya disalin!'
-        );
-      });
+function leafRect(){
+  const svg=$("svg.plant"),r=svg.getBoundingClientRect(),gr=garden.getBoundingClientRect(),sc=r.height/280;
+  return {x:r.left-gr.left+52*sc,y:r.top-gr.top+90*sc,w:216*sc,h:108*sc};
+}
+function layout(){
+  const d=window.devicePixelRatio||1;fx.width=garden.clientWidth*d;fx.height=garden.clientHeight*d;fctx.setTransform(d,0,0,d,0,0);
+  const L=leafRect(),lb=$("#leafbox");lb.style.left=L.x+"px";lb.style.top=L.y+"px";lb.style.width=L.w+"px";lb.style.height=L.h+"px";
+}
+window.addEventListener("resize",layout);
 
-      document.getElementById('btnSimpanTarikh').addEventListener('click', () => {
-        copyText(
-          'Lawatan Industri SKM 2 (Pengeluaran Makanan) | Selasa, 2.2.2027 | Kilang Nestlé Rembau | Berkumpul jam 7.30 pagi',
-          'Info tarikh berjaya disalin!'
-        );
-      });
+function build(){
+  $("#toks").innerHTML="";const W=garden.clientWidth,H=garden.clientHeight;
+  G.toks=ITEMS.filter(i=>!G.leaf.has(i.k)).map((it,n)=>{
+    const el=document.createElement("div");el.className="tok";el.innerHTML=`<span class="e">${it.e}</span>${it.n}`;$("#toks").appendChild(el);
+    const side=n%2===0;
+    const t={it,el,w:el.offsetWidth,h:el.offsetHeight,x:side?10+Math.random()*(W*0.22):W*0.70+Math.random()*(W*0.22),y:18+Math.random()*(H*0.58),vx:(Math.random()-.5)*35,vy:(Math.random()-.5)*35,wob:Math.random()*6};
+    el.addEventListener("pointerdown",e=>{if(!started)return;e.preventDefault();garden.setPointerCapture&&garden.setPointerCapture(e.pointerId);grab(t,e.clientX-garden.getBoundingClientRect().left,e.clientY-garden.getBoundingClientRect().top);});
+    return t;
+  });
+}
+function grab(t,x,y){if(G.held)return;G.held=t;t.ox=x-t.x;t.oy=y-t.y;t.el.classList.add("held");}
+function inLeaf(x,y){const L=leafRect();return x>L.x&&x<L.x+L.w&&y>L.y&&y<L.y+L.h;}
+function moveHeld(x,y){const t=G.held;if(!t)return;t.x=x-t.ox;t.y=y-t.oy;$("#leafbox").classList.toggle("hot",inLeaf(x,y));}
+function release(x,y){const t=G.held;if(!t)return;G.held=null;t.el.classList.remove("held");$("#leafbox").classList.remove("hot");
+  if(inLeaf(x,y)){G.leaf.add(t.it.k);t.el.remove();G.toks=G.toks.filter(k=>k!==t);renderLeaf();toast(t.it.n+" dimasukkan ke dalam mangkuk");}}
+const gpos=e=>{const r=garden.getBoundingClientRect();return {x:e.clientX-r.left,y:e.clientY-r.top};};
+garden.addEventListener("pointermove",e=>{if(G.held&&!(hand&&hand.on)){const p=gpos(e);moveHeld(p.x,p.y);}});
+garden.addEventListener("pointerup",e=>{if(G.held&&!hand.on){const p=gpos(e);release(p.x,p.y);}});
+garden.addEventListener("pointercancel",()=>{if(G.held&&!hand.on)release(-1,-1);});
+function renderLeaf(){$("#inleaf").innerHTML=G.leaf.size?"<b style='font-size:14px'>Dalam mangkuk:</b>"+[...G.leaf].map(k=>`<span>${ITEMS.find(i=>i.k===k).e} ${NAME[k]}</span>`).join(""):`<span class="muted" style="border:0;background:none">Dalam mangkuk: kosong</span>`;}
 
-      // Akordion kad aktiviti
-      document.querySelectorAll('.activity-header').forEach(header => {
-        header.addEventListener('click', () => {
-          const card = header.closest('.activity-card');
-          const isOpen = card.classList.toggle('open');
-          header.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-        });
-      });
+$("#realBtn").onclick=()=>{
+  const on=!$("#garden").classList.contains("real");
+  $("#garden").classList.toggle("real",on);
+  $("#realBtn").setAttribute("aria-pressed",on);
+  $("#realBtn").textContent=on?"🖼 Guna mangkuk lukisan":"🥗 Guna mangkuk sebenar";
+  if(on)sd("cadangan","Bagus! Pastikan mangkuk sebenar berada dalam bulatan putus-putus, kemudian masukkan bahan.");
+};
+$("#emptyBtn").onclick=()=>{G.leaf.clear();renderLeaf();build();$("#leafbox").classList.remove("glow");};
+$("#startBtn").onclick=()=>{started=true;$("#startBtn").hidden=true;sd("pencetus","Misi 1: hasilkan Salad Bijirin (Grain Salad). Seret Sayuran segar dan Bijirin (oat/quino) ke dalam mangkuk, kemudian tekan Uji mangkuk.");toast("Misi 1 dimulakan");renderMissions();};
 
-      // Pengendalian borang pendaftaran
-      form.addEventListener('submit', (e) => {
-        e.preventDefault();
-        const nama = document.getElementById('namaPeserta').value.trim();
-        const telefon = document.getElementById('noTelefon').value.trim();
-        const kategori = form.querySelector('input[name="kategori"]:checked').value;
-        const catatan = document.getElementById('catatan').value.trim() || 'Tiada';
+const MIS=[
+  {id:"m1",t:"Hasilkan Salad Bijirin (Grain Salad).",h:"Masukkan 🥬 Sayuran segar dan 🌾 Bijirin (oat/quino) ke dalam mangkuk, kemudian tekan <b>Uji mangkuk</b>.",ok:r=>r.sayur&&r.bijirin&&!r.o.includes("gelatin")},
+  {id:"m2",t:"Sediakan salad berkualiti tanpa overdressing.",h:"Tekan <b>Kosongkan mangkuk</b>. Masukkan 🥬 Sayuran segar, 🧼 Periksa, basuh & keringkan, dan 🫙 Light dressing / on the side. Jangan guna overdressing!",ok:r=>r.sayur&&r.basuh&&r.light&&!r.o.includes("over")},
+  {id:"m3",t:"Uji kesan apabila overdressing digunakan.",h:"Masukkan 🥬 Sayuran segar dan 🫗 Overdressing ke dalam mangkuk, kemudian tekan <b>Uji mangkuk</b>.",ok:r=>r.sayur&&r.o.includes("over")},
+  {id:"m4",t:"Pilih kaedah penyimpanan salad yang betul.",h:"Tekan <b>Kosongkan mangkuk</b>. Masukkan 🥬 Sayuran segar dan 🧻 Bekas + tuala kertas, kemudian tekan <b>Uji mangkuk</b>.",ok:r=>r.sayur&&r.simpan}
+];
+function renderMissions(){misUI($("#missions"),MIS,S.mis,{started:()=>started,start:()=>{if(!started)$("#startBtn").click();}});}
+renderMissions();
 
-        if (!nama || !telefon) return;
+$("#testBtn").onclick=()=>{
+  if(!started){toast("Pilih cara bermula dahulu (butang ✋ atau 📷)");return;}
+  if(!G.leaf.size){toast("Masukkan sekurang-kurangnya satu bahan ke dalam mangkuk");return;}
+  const r={
+    sayur:G.leaf.has("sayur"),
+    bijirin:G.leaf.has("bijirin"),
+    basuh:G.leaf.has("basuh"),
+    light:G.leaf.has("light"),
+    simpan:G.leaf.has("simpan"),
+    o:[...G.leaf].filter(k=>["over","gelatin","jeruk"].includes(k))
+  };
+  r.ok=(r.sayur&&(r.bijirin||(r.basuh&&r.light)||r.simpan))&&!r.o.includes("over");
+  S.log.push(r);if(S.log.length>40)S.log.shift();star(1);
+  let msg;
+  if(r.o.includes("over")){$("#leafbox").classList.remove("glow");msg="Perhatian: Overdressing menghapuskan keunikan rasa dan tekstur bahan-bahan dalam salad!";}
+  else if(r.ok){G.glow=2.5;spawn();$("#leafbox").classList.add("glow");msg="Berjaya! Gabungan bahan dan teknik kamu menghasilkan salad yang baik.";}
+  else{$("#leafbox").classList.remove("glow");msg="Mangkuk belum lengkap. Pastikan gabungan bahan atau kaedah penyimpanan yang betul ada.";}
+  for(const m of MIS){
+    if(!S.mis[m.id]&&m.ok(r)){S.mis[m.id]=true;star(2);msg=`${sdChip("pujian")}${pr()} Misi selesai: ${m.t}`;break;}
+  }
+  const left=MIS.filter(m=>!S.mis[m.id]).length;
+  $("#fb0").innerHTML=`<div class="fb ${r.ok?"ok":"info"}">${msg}</div>`+(left===0?`<div class="fb info" style="margin-top:8px"><b>Semua misi selesai!</b> Mari lihat semula percubaan kamu. <button class="btn sm" style="--c:var(--ro)" id="toRO">Ke Renung</button></div>`:"");
+  if(left===0){S.done[0]=true;award("Peneroka Dapur Salad");const b=$("#toRO");if(b)b.onclick=()=>go(1);}
+  const nx=MIS.find(m=>!S.mis[m.id]);
+  $("#g0").textContent=nx?"Misi seterusnya: "+nx.t+" Kosongkan mangkuk dahulu jika perlu.":"Tahniah! Semua misi selesai. Mari kita renung hasil percubaan kamu.";
+  renderMissions();save();
+};
+function spawn(){const L=leafRect();for(let i=0;i<16;i++)G.parts.push({x:L.x+L.w*(0.25+Math.random()*0.5),y:L.y+L.h*(0.3+Math.random()*0.4),vy:-35-Math.random()*45,vx:(Math.random()-.5)*24,life:1+Math.random(),e:["✨","🥗","🥬","⭐"][i%4]});}
+let last=performance.now();
+function loop(t){
+  const dt=Math.min(.05,(t-last)/1000);last=t;const W=garden.clientWidth,H=garden.clientHeight;
+  if(!W){requestAnimationFrame(loop);return;}
+  fctx.clearRect(0,0,W,H);
+  G.toks.forEach(k=>{if(k===G.held)return;k.x+=k.vx*dt;k.y+=k.vy*dt;k.wob+=dt*2;
+    if(k.x<6){k.x=6;k.vx=Math.abs(k.vx);}if(k.x+k.w>W-6){k.x=W-6-k.w;k.vx=-Math.abs(k.vx);}
+    if(k.y<6){k.y=6;k.vy=Math.abs(k.vy);}if(k.y+k.h>H*0.72){k.y=H*0.72-k.h;k.vy=-Math.abs(k.vy);}
+    if(Math.hypot(k.vx,k.vy)<15){k.vx+=(Math.random()-.5)*14;k.vy+=(Math.random()-.5)*14;}});
+  G.toks.forEach(k=>{const rot=k===G.held?0:Math.sin(k.wob)*0.05;k.el.style.transform=`translate(${k.x}px,${k.y}px) rotate(${rot}rad)${k===G.held?" scale(1.06)":""}`;});
+  G.parts=G.parts.filter(p=>(p.life-=dt*0.6)>0);
+  G.parts.forEach(p=>{p.x+=p.vx*dt;p.y+=p.vy*dt;fctx.globalAlpha=Math.min(1,p.life);fctx.font="20px serif";fctx.textAlign="center";fctx.fillText(p.e,p.x,p.y);});
+  fctx.globalAlpha=1;
+  if(hand.on&&hand.pts){hand.draw(fctx,t);if(G.held&&hand.x!=null){fctx.save();fctx.strokeStyle="#F59E0B";fctx.lineWidth=2.5;fctx.setLineDash([8,6]);fctx.beginPath();fctx.moveTo(hand.x,hand.y);fctx.lineTo(G.held.x+G.held.w/2,G.held.y+G.held.h/2);fctx.stroke();fctx.restore();}}
+  if(!started){fctx.fillStyle="rgba(27,36,48,.5)";fctx.fillRect(0,0,W,H);fctx.fillStyle="#fff";fctx.font="800 22px 'Bricolage Grotesque',sans-serif";fctx.textAlign="center";fctx.fillText("Pilih cara bermula di atas",W/2,H/2);}
+  trackHand();requestAnimationFrame(loop);
+}
 
-        // Jana slip ringkasan
-        slipRingkasan.innerHTML = `
-          <p><strong>Program:</strong> Lawatan Industri SKM 2</p>
-          <p><strong>Tarikh:</strong> Selasa, 2 Februari 2027</p>
-          <p><strong>Tempat:</strong> Kilang Nestlé Rembau</p>
-          <hr style="border: 0; border-top: 1px solid #cbd5e1; margin: 8px 0;">
-          <p><strong>Nama:</strong> ${nama}</p>
-          <p><strong>Kategori:</strong> ${kategori}</p>
-          <p><strong>No. Telefon:</strong> ${telefon}</p>
-          <p><strong>Catatan:</strong> ${catatan}</p>
-        `;
+/* ===== Modul tangan AI (MediaPipe Hands: HandLandmarker, 21 titik sendi, cubit) ===== */
+const HAND_LINKS=[[0,1],[1,2],[2,3],[3,4],[0,5],[5,6],[6,7],[7,8],[5,9],[9,10],[10,11],[11,12],[9,13],[13,14],[14,15],[15,16],[13,17],[17,18],[18,19],[19,20],[0,17]];
+function camErr(e){const n=e&&e.name||"",m=e&&e.message||String(e);
+  if(n==="NotAllowedError"||n==="SecurityError")return "kebenaran kamera disekat. Benarkan kamera pada pelayar dan muat semula halaman";
+  if(n==="NotReadableError"||n==="TrackStartError"||/could not start|in use/i.test(m))return "kamera sedang digunakan aplikasi lain";
+  if(n==="NotFoundError"||n==="OverconstrainedError")return "tiada kamera dijumpai pada peranti ini";
+  if(/import|fetch|network|Failed to load/i.test(m))return "AI pengesan tangan gagal dimuat. Semak sambungan internet";
+  return m;}
+async function makeLandmarker(vision,fs){const opt=d=>({baseOptions:{modelAssetPath:"https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task",delegate:d},runningMode:"VIDEO",numHands:1});
+  try{return await vision.HandLandmarker.createFromOptions(fs,opt("GPU"));}catch(e){return await vision.HandLandmarker.createFromOptions(fs,opt("CPU"));}}
+function makeHand(box,video){
+  const H={on:false,pts:null,x:null,y:null,pinch:false,was:false,hl:null,lastT:-1};
+  H.start=async(stat)=>{H.cancel=false;H.starting=true;try{await H._start(stat);}finally{H.starting=false;}};
+  const CX=()=>{if(H.cancel)throw new Error("dibatalkan");};
+  H._start=async(stat)=>{
+    if(!window.isSecureContext||!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia)throw new Error("kamera memerlukan pautan https dan pelayar yang menyokong kamera");
+    stat("Membuka kamera…");
+    let stream;try{stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:"user",width:640,height:480},audio:false});}catch(e){throw new Error(camErr(e));}
+    if(H.cancel){stream.getTracks().forEach(t=>t.stop());CX();}video.srcObject=stream;video.hidden=false;await video.play();CX();
+    stat("Memuatkan AI pengesan tangan…");
+    let vision;try{vision=await import("https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14");}catch(e){throw new Error(camErr(new Error("import "+(e&&e.message))));}
+    const fs=await vision.FilesetResolver.forVisionTasks("https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14/wasm");
+    H.hl=await makeLandmarker(vision,fs);
+    if(H.cancel){H.stop();CX();}
+    H.on=true;
+  };
+  H.stop=()=>{H.cancel=true;H.on=false;H.pts=null;H.x=null;H.pinch=false;try{const s=video.srcObject;if(s)s.getTracks().forEach(t=>t.stop());}catch(e){}video.srcObject=null;video.hidden=true;try{if(H.hl)H.hl.close();}catch(e){}H.hl=null;};
+  H.update=(thr)=>{H.was=H.pinch;
+    if(!H.on||!H.hl||video.readyState<2||video.currentTime===H.lastT)return false;H.lastT=video.currentTime;
+    const res=H.hl.detectForVideo(video,performance.now());
+    if(!res.landmarks||!res.landmarks.length){H.pts=null;H.x=null;H.pinch=false;return true;}
+    const W=box.clientWidth,Hh=box.clientHeight,vw=video.videoWidth||640,vh=video.videoHeight||480,sc=Math.max(W/vw,Hh/vh),ox=(W-vw*sc)/2,oy=(Hh-vh*sc)/2;
+    H.pts=res.landmarks[0].map(p=>({x:W-(p.x*vw*sc+ox),y:p.y*vh*sc+oy}));
+    const a=H.pts[4],b=H.pts[8],w=H.pts[0];H.x=(a.x+b.x)/2;H.y=(a.y+b.y)/2;
+    const span=Math.hypot(w.x-H.pts[9].x,w.y-H.pts[9].y)||1;
+    const tips=[8,12,16,20].map(k=>Math.hypot(H.pts[k].x-w.x,H.pts[k].y-w.y)).reduce((s,v)=>s+v,0)/4;
+    H.pinch=Math.hypot(a.x-b.x,a.y-b.y)<(thr||45)||tips<span*1.05;return true;};
+  H.draw=(ctx,t)=>{if(!H.on||!H.pts)return;const col=H.pinch?"#F59E0B":"#06B6D4";ctx.save();
+    ctx.strokeStyle=col;ctx.lineWidth=3;ctx.shadowColor=col;ctx.shadowBlur=8;
+    HAND_LINKS.forEach(([i,j])=>{ctx.beginPath();ctx.moveTo(H.pts[i].x,H.pts[i].y);ctx.lineTo(H.pts[j].x,H.pts[j].y);ctx.stroke();});
+    ctx.fillStyle="#fff";H.pts.forEach(p=>{ctx.beginPath();ctx.arc(p.x,p.y,3.5,0,Math.PI*2);ctx.fill();});ctx.shadowBlur=0;
+    const r=H.pinch?13+Math.sin((t||0)/120)*3:22;ctx.lineWidth=3;ctx.beginPath();ctx.arc(H.x,H.y,r,0,Math.PI*2);ctx.stroke();
+    if(H.pinch){ctx.fillStyle="rgba(245,158,11,.25)";ctx.fill();}
+    ctx.font="700 12px 'Atkinson Hyperlegible',sans-serif";ctx.textAlign="center";ctx.fillStyle=col;ctx.fillText(H.pinch?"✊ MEMEGANG":"🖐️ SEDIA",H.x,H.y-r-8);ctx.restore();};
+  return H;
+}
+const hand=makeHand(garden,$("#vid"));
+function trackHand(){if(!hand.update(45))return;
+  if(hand.x==null){if(G.held)release(-1,-1);return;}
+  if(hand.pinch&&!hand.was&&started){let best=null,bd=1e9;G.toks.forEach(k=>{const d=Math.hypot(k.x+k.w/2-hand.x,k.y+k.h/2-hand.y);if(d<bd&&d<90){bd=d;best=k;}});if(best)grab(best,hand.x,hand.y);}
+  if(hand.pinch&&G.held)moveHeld(hand.x,hand.y);
+  if(!hand.pinch&&hand.was&&G.held)release(hand.x,hand.y);}
 
-        form.style.display = 'none';
-        successState.classList.add('active');
-        showToast('Kehadiran berjaya didaftarkan!');
-      });
+$("#camBtn").onclick=async()=>{const st=$("#camStat");
+  try{await hand.start(t=>st.textContent=t);if(!started)$("#startBtn").click();$("#realRow").hidden=false;st.textContent="Gerak tangan aktif: cubit bahan untuk memegang, bawa ke mangkuk, buka jari untuk melepaskan.";}
+  catch(e){if(e&&e.message==="dibatalkan")return;st.textContent="Kamera atau gerak tangan tidak dapat digunakan ("+(e&&e.message?e.message:e)+"). Guna sentuhan atau tetikus.";hand.on=false;}};
+(function(){const cb=$("#camBtn");if(!cb)return;const orig=cb.onclick,lab=cb.innerHTML;const off=()=>{hand.stop();cb.innerHTML=lab;$("#realRow").hidden=true;$("#garden").classList.remove("real");$("#realBtn").setAttribute("aria-pressed","false");$("#realBtn").textContent="🥗 Guna mangkuk sebenar";};
+  cb.onclick=async(e)=>{if(hand.on||hand.starting){off();const st=$("#camStat");if(st)st.textContent="Kamera ditutup. Teruskan dengan jari atau tetikus.";return;}cb.innerHTML="⏹ Tutup kamera";await orig(e);if(!hand.on&&!hand.starting)cb.innerHTML=lab;};
+  window.__handOff=()=>{if(hand.on||hand.starting)off();};})();
 
-      // Reset borang untuk daftar peserta lain
-      document.getElementById('btnDaftarLagi').addEventListener('click', () => {
-        form.reset();
-        successState.classList.remove('active');
-        form.style.display = 'block';
-      });
-    })();
-  </script>
+/* ================= FASA 2: RENUNG ================= */
+function sample(){
+  if(S.log.length>=3)return S.log;
+  return [
+    {sayur:1,bijirin:1,basuh:0,light:0,simpan:0,o:[],ok:true},
+    {sayur:1,bijirin:0,basuh:1,light:1,simpan:0,o:[],ok:true},
+    {sayur:1,bijirin:0,basuh:0,light:0,simpan:0,o:["over"],ok:false}
+  ];
+}
+const yn=v=>v?"✓":"–";
+function renderRO(){
+  const d=sample(),own=S.log.length>=3;
+  $("#logBody").innerHTML=d.map((r,i)=>`<tr><td>${i+1}</td><td>${r.sayur?"Sayur":""}${r.bijirin?" + Bijirin":""}</td><td>${r.basuh?"Basuh":""}${r.light?" + Light dressing":""}</td><td>${r.simpan?"Bekas+tuala kertas":"–"}</td><td>${r.o.map(k=>NAME[k]).join(", ")||"–"}</td><td><b>${r.ok?"berjaya":"kurang berkualiti"}</b></td></tr>`).join("")+(own?"":`<tr><td colspan="6" class="muted">Contoh data. Kembali ke fasa Alami untuk menghasilkan data kamu sendiri.</td></tr>`);
+  const qs=[
+    {q:"Apa yang berubah apabila <b><i>dressing</i> ditambah secara berlebihan (<i>overdressing</i>)</b> dalam salad?",o:["Menghapuskan keunikan rasa dan tekstur bahan","Menjadikan salad lebih rangup","Tiada perubahan"],a:0,why:"Overdressing boleh menghapuskan keunikan rasa dan tekstur bahan-bahan dalam salad."},
+    {q:"Apa yang berubah pada <b><i>grain salad</i></b> apabila bahan bijirin dikeluarkan?",o:["Bukan lagi salad bijirin (hanya sayuran)","Rasa menjadi lebih masin","Berubah menjadi salad gelatin"],a:0,why:"Grain salad ialah campuran di antara sayuran dan bijirin seperti beras, gandum, barli, jagung, oat dan quino."},
+    {q:"Apa yang berubah apabila buah hancur ketika dipotong untuk salad buah tetapi <b>tidak dicelup dalam asid</b> (seperti jus buah <i>tart</i>)?",o:["Rupa dan tekstur terjejas","Buah menjadi lebih manis","Buah bertambah segar"],a:0,why:"Buah yang hancur apabila dipotong perlu dicelup ke dalam asid seperti jus buah tart."}
+  ];
+  let i=0;const show=()=>{const q=qs[i];$("#roQ").innerHTML=`<h3>Renung ${i+1}/3</h3><p>${q.q}</p><div class="opts">${q.o.map((o,k)=>`<button class="opt" data-k="${k}">${o}</button>`).join("")}</div><div id="roFb"></div>`;
+    $$("#roQ .opt").forEach(b=>b.onclick=()=>{if($("#roQ .right"))return;const ok=+b.dataset.k===q.a;b.classList.add(ok?"right":"wrong");if(!ok)$$("#roQ .opt")[q.a].classList.add("right");if(ok){star(1);sd("pujian","Tepat sekali!");}else sd("cadangan","Lihat semula log percubaan dan penerangan.");
+      $("#roFb").innerHTML=`<div class="fb ${ok?"ok":"bad"}">${ok?pr():"Lihat semula log percubaan."} ${q.why}</div>`+(i<2?`<div class="row" style="margin-top:8px"><button class="btn sm" id="roNext">Soalan seterusnya</button></div>`:`<div class="fb info" style="margin-top:8px">Kamu sudah menemui corak penting dalam penyediaan salad.</div>`);
+      const n=$("#roNext");if(n)n.onclick=()=>{i++;show();};if(i===2)S.done[1]=true;save();});};show();
+}
+function mic(btn,ta,stat,cb){
+  const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+  btn.onclick=()=>{if(!SR){stat.textContent="Pelayar ini tidak menyokong suara ke teks. Guna Chrome atau Edge, atau taip sahaja.";return;}
+    try{const r=new SR();r.lang="ms-MY";r.interimResults=true;const base=ta.value?ta.value+" ":"";btn.classList.add("on");stat.textContent="Mendengar… bercakap sekarang.";
+      r.onresult=e=>{let t="";for(const res of e.results)t+=res[0].transcript;ta.value=base+t;ta.dispatchEvent(new Event("input"));};
+      r.onerror=e=>{stat.textContent=e.error==="not-allowed"?"Mikrofon tidak dibenarkan.":"Tidak dapat mendengar ("+e.error+"). Cuba lagi atau taip.";};
+      r.onend=()=>{btn.classList.remove("on");if(stat.textContent.startsWith("Mendengar"))stat.textContent="Selesai. Jawapan kamu sedang disemak.";if(cb)cb();};r.start();}catch(e){stat.textContent="Suara ke teks tidak dapat dimulakan. Taip sahaja.";}};
+}
+mic($("#roMic"),$("#roText"),$("#roMicStat"),()=>$("#roCheck").click());
+const RO_K=[["menghapuskan rasa/tekstur",/hapus|hilang|rosak|rasa|tekstur/],["bijirin",/bijirin|beras|gandum|barli|jagung|oat|quino|grain/],["asid / jus buah tart",/asid|tart|jus|buah/]];
+$("#roCheck").onclick=()=>{const n=sdCheck($("#roText").value,RO_K,$("#roTxtFb"));if(n>=2&&!S.roStar){S.roStar=true;star(1);}};
+$("#roText").value=S.roText||"";$("#roText").oninput=()=>{S.roText=$("#roText").value;save();};
+
+/* ================= FASA 3: FAHAM (AIAdaptif.kuiz) ================= */
+let mapSel=0;
+function eqn(r){
+  const t=(label,have)=>`<span class="t ${r?(have?"have":"miss"):""}">${label}</span>`;
+  return `${t("🥬 Bahan Segar",r&&r.sayur)}<span>+</span>${t("🧼 Periksa, Basuh & Keringkan",r&&r.basuh)}<span class="arrow">🫙 light dressing<b>→</b>tuala kertas / kedap udara</span><span class="t">🥗 Salad Berkualiti</span>`;
+}
+function renderAC(){
+  const d=sample();if(mapSel>=d.length)mapSel=0;$("#eqn").innerHTML=eqn(null);
+  $("#mapPick").innerHTML=d.map((r,i)=>`<button class="opt" data-i="${i}" ${i===mapSel?'style="border-color:var(--ac);background:var(--ac-soft)"':""}>Percubaan ${i+1}</button>`).join("");
+  $$("#mapPick .opt").forEach(b=>b.onclick=()=>{mapSel=+b.dataset.i;renderAC();});
+  const r=d[mapSel];$("#eqn").innerHTML=eqn(r);
+  $("#mapNote").innerHTML=r.ok?`Dalam percubaan ${mapSel+1}, kombinasi bahan dan teknik adalah tepat tanpa <i>overdressing</i>.`:`Dalam percubaan ${mapSel+1}, terdapat kesilapan seperti <i>overdressing</i> atau bahan tidak lengkap.`;
+  $("#acText").value=S.acText||"";
+}
+$("#acText").oninput=()=>{S.acText=$("#acText").value;save();};
+mic($("#acMic"),$("#acText"),$("#acMicStat"),()=>$("#acCheck").click());
+const AC_K=[["menghapuskan keunikan rasa dan tekstur",/hapus|rasa|tekstur|overdressing/],["bahan kering bertumpuk di atas rim (heaping)",/heaping|tumpuk|rim|kering|cawan|sudu/]];
+$("#acCheck").onclick=()=>{const n=sdCheck($("#acText").value,AC_K,$("#acFb"));if(n>=2&&!S.acStar){S.acStar=true;star(2);}};
+
+if(window.AIAdaptif){
+  AIAdaptif.kuiz("#kuizSalad",{
+    soalan:[
+      {lvl:1,c:"jenis",t:"Manakah antara berikut merupakan contoh bijirin untuk menghasilkan <i>grain salad</i>?",o:["Beras, gandum, barli, jagung, oat, quino","Gelatin","Keju","Daging lembu"],a:"Beras, gandum, barli, jagung, oat, quino",h:"Fikirkan bahan bijirin yang dicampur dengan sayuran."},
+      {lvl:1,c:"prosedur",t:"Apakah perkara pertama yang perlu dilakukan ketika menyediakan hidangan salad?",o:["Memeriksa sayur-sayuran","Tambah dressing","Hias salad","Keringkan sayur-sayuran"],a:"Memeriksa sayur-sayuran",h:"Sebelum direndam atau dibasuh, apa yang perlu dipastikan dahulu?"},
+      {lvl:1,c:"kualiti",t:"Manakah antara berikut BUKAN sebahagian daripada 5 ciri kualiti salad?",o:["Kos","Kesegaran","Tekstur","Rasa / Rupa / Perasa"],a:"Kos",h:"Ciri kualiti salad berkaitan dengan deria makan dan penampilan."},
+      {lvl:2,c:"sukatan",t:"Apakah maksud istilah <i>heaping</i> semasa mengukur bahan?",o:["Bahan kering ditambah supaya bertumpuk di atas rim cawan pengukur atau sudu","Bahan cecair disukat di paras mata","Bahan melekit ditekan dalam cawan","Bahan diratakan dengan pisau"],a:"Bahan kering ditambah supaya bertumpuk di atas rim cawan pengukur atau sudu",h:"Ia melibatkan bahan kering dan permukaan atas rim alat pengukur."},
+      {lvl:2,c:"kualiti",t:"Mengapakah <i>overdressing</i> perlu dielakkan?",o:["Boleh menghapuskan keunikan rasa dan tekstur bahan-bahan dalam salad","Menyebabkan salad menjadi terlalu sejuk","Mengurangkan warna hiasan","Menjadikan salad cepat beku"],a:"Boleh menghapuskan keunikan rasa dan tekstur bahan-bahan dalam salad",h:"Fikirkan kesan dressing yang berlebihan ke atas sifat asal bahan."},
+      {lvl:2,c:"jenis",t:"Manakah antara berikut merupakan contoh <i>refresher course</i>?",o:["Hidangan utama salad hijau, dressing sayuran yang ringan, dan salad buah tart","Bound salad dengan overdressing","Sup pekat","Kek coklat"],a:"Hidangan utama salad hijau, dressing sayuran yang ringan, dan salad buah tart",h:"Pilih gabungan yang ringan dan menyegarkan."},
+      {lvl:3,c:"prosedur",t:"Apakah yang perlu dilakukan apabila buah hancur ketika dipotong semasa menyediakan salad buah?",o:["Dicelup ke dalam asid seperti jus buah tart","Dimasak dalam kuali panas","Direndam dalam minyak","Ditambah overdressing"],a:"Dicelup ke dalam asid seperti jus buah tart",h:"Gunakan cecair berasid daripada buah."},
+      {lvl:3,c:"prosedur",t:"Susun langkah awal teknik penyediaan sayur-sayuran mengikut urutan yang betul.",o:["Periksa → Rendam → Basuh → Bilas semula → Keringkan","Basuh → Potong → Rendam → Periksa","Potong → Basuh → Keringkan → Bilas semula","Rendam → Keringkan → Periksa → Basuh"],a:"Periksa → Rendam → Basuh → Bilas semula → Keringkan",h:"Pastikan bebas kotoran dahulu, kemudian baru bersihkan dan hilangkan air."},
+      {lvl:3,c:"kualiti",t:"Manakah antara berikut merupakan ciri pemeriksaan kualiti salad yang lengkap dari aspek keselamatan?",o:["Periksa bahan, serangga, bau, tarikh luput, pencemaran silang, suhu, alergi makanan, kebersihan","Harga bahan","Jenama bekas","Warna meja"],a:"Periksa bahan, serangga, bau, tarikh luput, pencemaran silang, suhu, alergi makanan, kebersihan",h:"Merangkumi aspek kesihatan pemakan, tarikh dan mikroorganisma."}
+    ],
+    pembetulan:{
+      jenis:{t:"Klasifikasi & Jenis Bahan Salad",d:"Padankan bahan dengan kategori: salad hijau, sayur mentah, makanan jeruk, kekacang & berkanji, buah-buahan, dan berprotein. Grain salad ialah campuran sayuran dan bijirin."},
+      sukatan:{t:"Teknik Pengukuran & Heaping",d:"Heaping ialah istilah mengukur bahan kering supaya bahan bertumpuk di atas rim cawan pengukur atau sudu."},
+      prosedur:{t:"Prosedur Penyediaan Salad",d:"Urutan tepat: Periksa → Rendam → Basuh → Bilas semula → Keringkan → Potong → Gaul → Tambah dressing → Hias."},
+      kualiti:{t:"Kualiti & Penyimpanan Salad",d:"Elakkan overdressing kerana menghapuskan keunikan rasa dan tekstur. Simpan dalam bekas kedap udara atau bekas/beg plastik dengan tuala kertas."}
+    },
+    jumlah:8,
+    mesej:(jenis,teks)=>{sd(jenis,teks);}
+  });
+}
+
+/* ================= FASA 4: CUBA ================= */
+const CH=[
+  {id:"c1",lvl:1,h:"Semak contoh bijirin untuk grain salad: beras, gandum, barli, jagung, oat, quino.",t:"Pesanan Pelanggan Grain Salad",i:"🌾",d:"Pelanggan memesan grain salad di restoran, tetapi stok beras dan barli habis. Adakah oat atau quino bersama sayuran masih boleh menghasilkan grain salad yang sah?",yes:true,why:"Ya! Oat dan quino adalah antara contoh bijirin yang digunakan dalam grain salad."},
+  {id:"c2",lvl:2,h:"Buah hancur ketika dipotong perlu dirawat dengan bahan berasid.",t:"Salad Buah Hancur di Dapur",i:"🍓",d:"Semasa menyediakan salad buah untuk jamuan, sebahagian potongan buah menjadi hancur. Adakah mencelupkannya ke dalam jus buah tart (asid) adalah tindakan yang betul?",yes:true,why:"Betul! Apabila buah hancur ketika dipotong, ia perlu dicelup ke dalam asid seperti jus buah tart."},
+  {id:"c3",lvl:3,h:"Ingat kesan overdressing terhadap rasa dan tekstur.",t:"Kawalan Dressing di Kafe",i:"🫗",d:"Pekerja baharu menuangkan dressing yang banyak (overdressing) terus ke dalam salad sebelum dihidang. Adakah ini mengekalkan keunikan rasa dan tekstur bahan salad?",yes:false,why:"Tidak! Overdressing boleh menghapuskan keunikan rasa dan tekstur bahan-bahan dalam salad."}
+];
+const A={cur:null,t0:0};
+function getRecLvl(){return (window.AIAdaptif&&AIAdaptif.tahap)?AIAdaptif.tahap().lvl:2;}
+function renderAE(){
+  const L=getRecLvl();
+  $("#chalList").innerHTML=CH.map(c=>`<button data-id="${c.id}" class="${S.chal[c.id]?"done":""}" aria-pressed="${A.cur&&A.cur.id===c.id}"><b>${c.i} ${c.t}</b><small>Aras ${c.lvl}${c.lvl===L?" · 🧠 Disyorkan AI":""}</small></button>`).join("");
+  $$("#chalList button").forEach(b=>b.onclick=()=>pickC(CH.find(c=>c.id===b.dataset.id)));
+  if(!A.cur)pickC(CH.find(c=>!S.chal[c.id]&&c.lvl===L)||CH[0]);
+  evidence();
+}
+function pickC(c){
+  A.cur=c;A.t0=Date.now();
+  $$("#chalList button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.id===c.id));
+  $("#cTitle").textContent=c.t;$("#cIcon").textContent=c.i;$("#cDesc").textContent=c.d;$("#cFb").innerHTML="";
+  $("#cAsk").innerHTML=`<label style="display:flex;flex-direction:column;gap:2px;font-weight:700;font-size:14.5px">Pilih ramalan kamu:<select id="pA" style="font:inherit;padding:8px;border-radius:10px;border:1.5px solid var(--line)"><option value="">-- Pilih --</option><option value="Ya">Ya</option><option value="Tidak">Tidak</option></select></label>`;
+}
+$("#cTest").onclick=()=>{
+  const c=A.cur,a=$("#pA").value;
+  if(!a){$("#cFb").innerHTML=`<div class="fb info">Pilih ramalan dahulu sebelum menguji.</div>`;return;}
+  const ok=(a==="Ya")===c.yes;S.preds.push(ok?1:0);
+  const secs=(Date.now()-A.t0)/1000;
+  if(window.AIAdaptif&&AIAdaptif.rekod)AIAdaptif.rekod({ok:ok,hints:0,secs:secs,exp:20,concept:"aplikasi"});
+  if(ok&&!S.chal[c.id]){S.chal[c.id]=true;star(3);}
+  const all=CH.every(x=>S.chal[x.id]);
+  if(all){S.done[3]=true;award("Chef Salad Pro");}
+  save();
+  $("#cFb").innerHTML=`<div class="fb ${ok?"ok":"bad"}">${ok?pr()+" Ramalan tepat! "+c.why:"Belum tepat. "+c.h}</div>`;
+  if(ok)sd("pujian","Ramalan kamu tepat! Kamu mengaplikasikan konsep penyediaan salad dengan betul.");
+  else sd("cadangan","Belum tepat. "+c.h);
+  renderAE();evidence();
+};
+function evidence(){
+  $("#evDone").textContent=CH.filter(c=>S.chal[c.id]).length+"/"+CH.length;
+  const p=S.preds;$("#evAcc").textContent=p.length?Math.round(p.reduce((a,b)=>a+b,0)/p.length*100)+"%":"–";
+  $("#evTrials").textContent=S.log.length;
+}
+
+sdIdle(()=>{
+  if(S.phase===0){if(!started)return "Tekan salah satu butang Mula untuk memulakan misi.";const nx=MIS.find(m=>!S.mis[m.id]);return nx?"Masih di situ? Cuba misi ini: "+nx.t:null;}
+  if(S.phase===1)return "Jangan lupa tulis atau cakap refleksi kamu, kemudian tekan Semak refleksi.";
+  if(S.phase===2)return "Cuba jawab kuiz atau semak penerangan kamu dengan butang Semak.";
+  const c=CH.find(x=>!S.chal[x.id]);return c?"Satu lagi situasi menunggu kamu: "+c.t+".":null;
+});
+layout();build();renderLeaf();requestAnimationFrame(loop);go(S.phase||0);
+})();
+</script>
+
+<script>
+(function(){const R=document.getElementById('resetAll');let armT=null;
+  window.resetApp=function(){if(!R)return;if(!R.classList.contains('warn')){R.classList.add('warn');R.textContent='Tekan lagi untuk padam semua';clearTimeout(armT);armT=setTimeout(()=>{R.classList.remove('warn');R.textContent='🔄 Mula semula';},4000);R.scrollIntoView({block:'nearest'});return;}
+    try{(R.dataset.key||"").split(",").forEach(k=>{k=k.trim();if(k)localStorage.removeItem(k);});if(window.AIAdaptif&&AIAdaptif.setSemula)AIAdaptif.setSemula();}catch(e){}location.reload();};
+  if(R)R.addEventListener('click',window.resetApp);})();
+(function(){const N=["Alami","Renung","Faham","Cuba"];
+  const ph=n=>document.querySelector('.phb[data-p="'+n+'"]');
+  document.querySelectorAll('.panel[data-p]').forEach(p=>{const i=+p.dataset.p;const d=document.createElement('div');d.className='pnav';
+    d.innerHTML=(i>0?'<button class="btn ghost" data-nav="'+(i-1)+'">← '+(i)+' '+N[i-1]+'</button>':'<a class="btn ghost" href="contoh.html">🏠 Menu contoh</a>')+'<span class="sp"></span>'+
+      (i<3?'<button class="btn" data-nav="'+(i+1)+'">'+(i+2)+' '+N[i+1]+' →</button>':'<a class="btn" href="contoh.html">Selesai: kembali ke menu 🏠</a>');
+    p.appendChild(d);});
+  document.querySelectorAll('[data-nav]').forEach(b=>{const pan=b.closest('.panel'),n=+b.dataset.nav,old=pan&&n>+pan.dataset.p?pan.querySelector('[data-go="'+n+'"]'):null;
+    if(old&&old.parentElement&&old.parentElement.classList.contains('row')&&old.parentElement.children.length===1)old.parentElement.hidden=true;
+    b.addEventListener('click',()=>{if(old)old.click();else{const t=ph(n);if(t)t.click();}});});
+})();
+</script>
+
+<footer class="credit" role="contentinfo">
+  <div class="logos"><img src="logo-ukm.png" alt="Universiti Kebangsaan Malaysia" onerror="this.remove()"><img src="logo-ftsm.png" alt="Fakulti Teknologi dan Sains Maklumat" onerror="this.remove()"></div>
+  <p><b>Didik<span class="bAR">AR</span>ealiti <span class="bAI">AI</span></b>: Simulator AR dan AI menerusi kitaran pembelajaran berasaskan pengalaman</p>
+  <p>© 2026 <a href="https://ftsm.ukm.my" target="_blank" rel="noopener">Fakulti Teknologi dan Sains Maklumat (FTSM)</a>, <a href="https://www.ukm.my" target="_blank" rel="noopener">Universiti Kebangsaan Malaysia</a></p>
+  <p>Diadaptasi oleh [nama guru, sekolah]</p>
+  <p class="lic">Boleh dikongsi dan diadaptasi untuk pendidikan dengan mengekalkan kredit ini · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ms" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a></p>
+</footer>
 </body>
 </html>
