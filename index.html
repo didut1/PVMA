@@ -1,0 +1,1086 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lawatan Industri SKM 2 — Kilang Nestlé Rembau</title>
+  <!-- Google Fonts: Anton untuk tajuk poster, Plus Jakarta Sans untuk bacaan mudah -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    /* ==========================================================================
+       PEMBOLEHUBAH REKA BENTUK (GAYA REKA BENTUK A - NEO-BRUTALIS)
+       ========================================================================== */
+    :root {
+      --teal: #0B6E69;
+      --teal-dark: #08534F;
+      --yellow: #F5D042;
+      --orange: #E05A33;
+      --orange-hover: #c94c28;
+      --green: #3CA35B;
+      --ink: #141414;
+      --cream: #FFFBEB;
+      --white: #FFFFFF;
+      --shadow-hard: 4px 4px 0 var(--ink);
+      --shadow-hard-lg: 6px 6px 0 var(--ink);
+      --border-thick: 2.5px solid var(--ink);
+      --radius-lg: 18px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--yellow);
+      color: var(--ink);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Bekas utama responsif */
+    .container {
+      width: 100%;
+      max-width: 540px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    /* ==========================================================================
+       BAHAGIAN HERO (TEAL GELAP)
+       ========================================================================== */
+    .hero {
+      background-color: var(--teal);
+      color: var(--white);
+      padding-top: 20px;
+      position: relative;
+      overflow: hidden;
+      border-bottom: 4px solid var(--ink);
+    }
+
+    .top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 18px;
+    }
+
+    .badge {
+      display: inline-block;
+      background-color: var(--ink);
+      color: var(--yellow);
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 999px;
+      letter-spacing: 0.02em;
+    }
+
+    .hero-quick-btn {
+      background-color: var(--white);
+      color: var(--ink);
+      border: 2px solid var(--ink);
+      box-shadow: 2px 2px 0 var(--ink);
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 6px 14px;
+      cursor: pointer;
+      transition: transform 0.1s ease, box-shadow 0.1s ease;
+    }
+
+    .hero-quick-btn:active {
+      transform: translate(2px, 2px);
+      box-shadow: 0 0 0 var(--ink);
+    }
+
+    .hero-title {
+      font-family: 'Anton', sans-serif;
+      font-size: clamp(2.4rem, 9vw, 3.4rem);
+      line-height: 0.96;
+      text-transform: uppercase;
+      letter-spacing: 0.015em;
+      margin-bottom: 12px;
+      color: var(--white);
+    }
+
+    .hero-subtitle {
+      font-size: 1rem;
+      color: #e6f4f3;
+      font-weight: 500;
+      margin-bottom: 18px;
+      max-width: 440px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 0.95rem;
+      padding: 12px 18px;
+      border: var(--border-thick);
+      border-radius: var(--radius-md);
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.15s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .btn-primary {
+      background-color: var(--orange);
+      color: var(--white);
+      box-shadow: var(--shadow-hard);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--orange-hover);
+    }
+
+    .btn-primary:active {
+      transform: translate(3px, 3px);
+      box-shadow: 1px 1px 0 var(--ink);
+    }
+
+    .btn-secondary {
+      background-color: var(--yellow);
+      color: var(--ink);
+      box-shadow: var(--shadow-hard);
+    }
+
+    .btn-secondary:active {
+      transform: translate(3px, 3px);
+      box-shadow: 1px 1px 0 var(--ink);
+    }
+
+    .btn-full {
+      width: 100%;
+    }
+
+    .hero-illustration {
+      display: block;
+      width: 100%;
+      max-width: 540px;
+      margin: 0 auto -2px;
+      height: auto;
+    }
+
+    /* ==========================================================================
+       BAHAGIAN UTAMA (KUNING TERANG)
+       ========================================================================== */
+    main {
+      padding: 22px 0 48px;
+    }
+
+    /* 3 Kotak Info Hitam Arang */
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .info-box {
+      background-color: var(--ink);
+      border-radius: var(--radius-md);
+      padding: 13px 8px;
+      text-align: center;
+      color: var(--white);
+    }
+
+    .info-box .val {
+      font-family: 'Anton', sans-serif;
+      font-size: 1.25rem;
+      color: var(--yellow);
+      line-height: 1.15;
+      letter-spacing: 0.02em;
+    }
+
+    .info-box .lbl {
+      font-size: 0.75rem;
+      color: #e2e8f0;
+      margin-top: 3px;
+      font-weight: 600;
+    }
+
+    /* Tajuk Seksyen */
+    .section-heading {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--ink);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      letter-spacing: -0.01em;
+    }
+
+    .section-tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      background-color: var(--white);
+      border: 1.5px solid var(--ink);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    /* Kad Maklumat Lokasi */
+    .location-card {
+      background-color: var(--white);
+      border: var(--border-thick);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-hard);
+      padding: 16px;
+      margin-bottom: 26px;
+    }
+
+    .location-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .location-icon {
+      width: 42px;
+      height: 42px;
+      min-width: 42px;
+      border-radius: 50%;
+      background-color: var(--teal);
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid var(--ink);
+    }
+
+    .location-info h3 {
+      font-size: 1rem;
+      font-weight: 800;
+      margin-bottom: 2px;
+    }
+
+    .location-info p {
+      font-size: 0.88rem;
+      color: #334155;
+      margin-bottom: 10px;
+    }
+
+    .location-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .btn-sm {
+      font-size: 0.8rem;
+      padding: 7px 12px;
+      border-radius: var(--radius-sm);
+      border: 2px solid var(--ink);
+      font-weight: 700;
+      background-color: var(--cream);
+      color: var(--ink);
+      box-shadow: 2px 2px 0 var(--ink);
+      cursor: pointer;
+    }
+
+    .btn-sm:active {
+      transform: translate(2px, 2px);
+      box-shadow: 0 0 0 var(--ink);
+    }
+
+    /* Kad Aktiviti (Boleh klik untuk lihat butiran) */
+    .activity-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 26px;
+    }
+
+    .activity-card {
+      background-color: var(--white);
+      border: var(--border-thick);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-hard);
+      overflow: hidden;
+    }
+
+    .activity-header {
+      width: 100%;
+      background: transparent;
+      border: none;
+      padding: 13px 14px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-align: left;
+      cursor: pointer;
+      font-family: inherit;
+      color: inherit;
+    }
+
+    .icon-circle {
+      width: 42px;
+      height: 42px;
+      min-width: 42px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--white);
+      border: 2px solid var(--ink);
+    }
+
+    .bg-teal { background-color: var(--teal); }
+    .bg-orange { background-color: var(--orange); }
+    .bg-green { background-color: var(--green); }
+
+    .activity-title-wrap {
+      flex: 1;
+    }
+
+    .activity-time {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 800;
+      color: var(--teal-dark);
+      background-color: #e6f4f3;
+      padding: 2px 8px;
+      border-radius: 999px;
+      margin-bottom: 3px;
+    }
+
+    .activity-title-wrap h4 {
+      font-size: 0.95rem;
+      font-weight: 800;
+      line-height: 1.25;
+    }
+
+    .activity-title-wrap p {
+      font-size: 0.82rem;
+      color: #475569;
+      margin-top: 2px;
+    }
+
+    .chevron {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      border: 2px solid var(--ink);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--yellow);
+      transition: transform 0.2s ease;
+    }
+
+    .activity-card.open .chevron {
+      transform: rotate(180deg);
+    }
+
+    .activity-details {
+      display: none;
+      padding: 0 14px 14px 68px;
+      font-size: 0.85rem;
+      color: #1e293b;
+      border-top: 1.5px dashed #cbd5e1;
+      padding-top: 10px;
+    }
+
+    .activity-card.open .activity-details {
+      display: block;
+    }
+
+    /* Kad Komentar / Testimoni */
+    .quote-card {
+      background-color: var(--cream);
+      border: var(--border-thick);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-hard);
+      padding: 15px 16px;
+      margin-bottom: 28px;
+    }
+
+    .quote-text {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--ink);
+      line-height: 1.45;
+      margin-bottom: 8px;
+    }
+
+    .quote-author {
+      font-size: 0.8rem;
+      font-weight: 800;
+      color: var(--teal);
+    }
+
+    /* Kotak Peringatan Penting */
+    .notice-box {
+      background-color: var(--teal-dark);
+      color: var(--white);
+      border: var(--border-thick);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      margin-bottom: 28px;
+      font-size: 0.85rem;
+    }
+
+    .notice-box strong {
+      color: var(--yellow);
+      display: block;
+      margin-bottom: 4px;
+      font-size: 0.9rem;
+    }
+
+    .notice-box ul {
+      padding-left: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--ink);
+      padding: 20px 16px 90px;
+    }
+
+    /* Bar Butang Melekat di Bawah (Telefon Pintar) */
+    .sticky-cta {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background-color: var(--yellow);
+      border-top: 3px solid var(--ink);
+      padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+      z-index: 40;
+    }
+
+    .sticky-cta-inner {
+      max-width: 540px;
+      margin: 0 auto;
+    }
+
+    /* ==========================================================================
+       MODAL BORANG PENDAFTARAN
+       ========================================================================== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background-color: rgba(20, 20, 20, 0.72);
+      z-index: 100;
+      display: none;
+      align-items: flex-end;
+      justify-content: center;
+      padding: 12px;
+    }
+
+    .modal-backdrop.active {
+      display: flex;
+    }
+
+    @media (min-width: 600px) {
+      .modal-backdrop {
+        align-items: center;
+      }
+    }
+
+    .modal-box {
+      width: 100%;
+      max-width: 480px;
+      max-height: 92vh;
+      overflow-y: auto;
+      background-color: var(--cream);
+      border: 3px solid var(--ink);
+      border-radius: 20px;
+      box-shadow: var(--shadow-hard-lg);
+      padding: 20px;
+      position: relative;
+    }
+
+    .modal-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--ink);
+    }
+
+    .modal-header h3 {
+      font-size: 1.2rem;
+      font-weight: 800;
+    }
+
+    .close-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 2px solid var(--ink);
+      background-color: var(--yellow);
+      color: var(--ink);
+      font-size: 1.2rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 800;
+      margin-bottom: 5px;
+    }
+
+    .form-control {
+      width: 100%;
+      font-family: inherit;
+      font-size: 0.95rem;
+      padding: 10px 12px;
+      border: 2px solid var(--ink);
+      border-radius: var(--radius-sm);
+      background-color: var(--white);
+      color: var(--ink);
+    }
+
+    .form-control:focus {
+      outline: 3px solid var(--yellow);
+    }
+
+    .radio-group {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .radio-option {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--white);
+      border: 2px solid var(--ink);
+      border-radius: var(--radius-sm);
+      padding: 10px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .checkbox-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      background-color: #e6f4f3;
+      border: 1.5px solid var(--ink);
+      border-radius: var(--radius-sm);
+      padding: 10px;
+    }
+
+    .checkbox-row input {
+      width: 18px;
+      height: 18px;
+      margin-top: 2px;
+      accent-color: var(--teal);
+    }
+
+    /* Paparan Slip Pengesahan */
+    .success-state {
+      display: none;
+      text-align: center;
+      padding: 10px 0 4px;
+    }
+
+    .success-state.active {
+      display: block;
+    }
+
+    .success-icon {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background-color: var(--green);
+      color: var(--white);
+      border: 3px solid var(--ink);
+      box-shadow: 3px 3px 0 var(--ink);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 14px;
+    }
+
+    .slip-box {
+      background-color: var(--white);
+      border: 2px dashed var(--ink);
+      border-radius: var(--radius-md);
+      padding: 14px;
+      text-align: left;
+      font-size: 0.86rem;
+      margin: 14px 0 18px;
+    }
+
+    .slip-box p + p {
+      margin-top: 5px;
+    }
+
+    /* Notifikasi Toast Ringkas */
+    .toast {
+      position: fixed;
+      top: 16px;
+      left: 50%;
+      transform: translateX(-50%) translateY(-100px);
+      background-color: var(--ink);
+      color: var(--yellow);
+      border: 2px solid var(--yellow);
+      border-radius: 999px;
+      padding: 10px 18px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      z-index: 200;
+      transition: transform 0.25s ease;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+      white-space: nowrap;
+    }
+
+    .toast.show {
+      transform: translateX(-50%) translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Notifikasi Toast -->
+  <div id="toast" class="toast" role="status" aria-live="polite">Berjaya!</div>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <header class="hero">
+    <div class="container">
+      <div class="top-bar">
+        <span class="badge">SKM 2 &bull; Pengeluaran Makanan</span>
+        <button type="button" class="hero-quick-btn" id="btnScrollInfo">Info Program</button>
+      </div>
+
+      <h1 class="hero-title">Lawatan Industri<br>Kilang Nestlé Rembau</h1>
+      <p class="hero-subtitle">
+        Pendedahan sebenar untuk murid dan ibu bapa mengenai operasi moden, kawalan kualiti serta keselamatan makanan di industri pengeluaran makanan.
+      </p>
+
+      <div class="hero-actions">
+        <button type="button" class="btn btn-primary" data-open-modal>
+          Daftar kehadiran
+        </button>
+        <button type="button" class="btn btn-secondary" id="btnScrollAktiviti">
+          Lihat atur cara
+        </button>
+      </div>
+    </div>
+
+    <!-- Ilustrasi SVG Geometri Asal: Kilang Pengeluaran Makanan -->
+    <svg class="hero-illustration" viewBox="0 0 540 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <!-- Matahari / Lencana Bulat -->
+      <circle cx="458" cy="40" r="24" fill="#F5D042"/>
+      <!-- Bangunan Kilang Kiri -->
+      <path d="M26 116V68L72 48V68L118 48V116H26Z" fill="#08534F" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round"/>
+      <rect x="44" y="80" width="18" height="18" fill="#F5D042"/>
+      <rect x="80" y="80" width="18" height="18" fill="#F5D042"/>
+      <!-- Bangunan Pengeluaran Utama -->
+      <rect x="142" y="42" width="196" height="74" fill="#08534F" stroke="#FFFFFF" stroke-width="3"/>
+      <rect x="164" y="20" width="24" height="22" fill="#08534F" stroke="#FFFFFF" stroke-width="3"/>
+      <rect x="218" y="68" width="44" height="48" fill="#F5D042"/>
+      <rect x="164" y="58" width="24" height="20" fill="#F5D042"/>
+      <rect x="288" y="58" width="24" height="20" fill="#F5D042"/>
+      <!-- Tangki Silo Makanan -->
+      <path d="M366 116V64C366 50 408 50 408 64V116H366Z" fill="#3CA35B" stroke="#FFFFFF" stroke-width="3"/>
+      <path d="M418 116V74C418 62 454 62 454 74V116H418Z" fill="#E05A33" stroke="#FFFFFF" stroke-width="3"/>
+      <!-- Garisan Tanah -->
+      <rect x="0" y="114" width="540" height="8" fill="#141414"/>
+    </svg>
+  </header>
+
+  <!-- ==================== KANDUNGAN UTAMA ==================== -->
+  <main class="container">
+
+    <!-- 3 Kotak Ringkasan Tarikh, Hari & Lokasi -->
+    <section id="infoProgram" aria-label="Ringkasan tarikh dan tempat">
+      <div class="info-grid">
+        <div class="info-box">
+          <div class="val">Selasa</div>
+          <div class="lbl">Hari Lawatan</div>
+        </div>
+        <div class="info-box">
+          <div class="val">2.2.2027</div>
+          <div class="lbl">Tarikh Rasmi</div>
+        </div>
+        <div class="info-box">
+          <div class="val">Rembau</div>
+          <div class="lbl">Kilang Nestlé</div>
+        </div>
+      </div>
+
+      <!-- Kad Lokasi & Tindakan -->
+      <div class="location-card">
+        <div class="location-row">
+          <div class="location-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+          </div>
+          <div class="location-info">
+            <h3>Kilang Nestlé Rembau</h3>
+            <p>Kawasan Perindustrian Chembong, Rembau, Negeri Sembilan. Berkumpul di sekolah jam 7.30 pagi.</p>
+            <div class="location-actions">
+              <button type="button" class="btn-sm" id="btnCopyAlamat">Salin alamat</button>
+              <button type="button" class="btn-sm" id="btnSimpanTarikh">Salin info tarikh</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seksyen Atur Cara / Aktiviti -->
+    <section id="seksyenAktiviti">
+      <h2 class="section-heading">
+        Atur Cara Aktiviti
+        <span class="section-tag">Ketik untuk butiran</span>
+      </h2>
+
+      <div class="activity-list">
+        <!-- Aktiviti 1 -->
+        <div class="activity-card open">
+          <button type="button" class="activity-header" aria-expanded="true">
+            <div class="icon-circle bg-teal">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </div>
+            <div class="activity-title-wrap">
+              <span class="activity-time">8.30 Pagi</span>
+              <h4>Taklimat Keselamatan &amp; Kebersihan</h4>
+              <p>Piawaian halal dan kebersihan makanan (GMP).</p>
+            </div>
+            <span class="chevron">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </span>
+          </button>
+          <div class="activity-details">
+            Murid dan ibu bapa akan diberi taklimat mengenai pemakaian pelindung diri (PPE), peraturan zon makanan bersih, serta prosedur keselamatan sepanjang berada di dalam kawasan kilang.
+          </div>
+        </div>
+
+        <!-- Aktiviti 2 -->
+        <div class="activity-card">
+          <button type="button" class="activity-header" aria-expanded="false">
+            <div class="icon-circle bg-orange">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+              </svg>
+            </div>
+            <div class="activity-title-wrap">
+              <span class="activity-time">9.30 Pagi</span>
+              <h4>Lawatan Barisan Pengeluaran</h4>
+              <p>Melihat proses pembuatan &amp; pembungkusan.</p>
+            </div>
+            <span class="chevron">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </span>
+          </button>
+          <div class="activity-details">
+            Tinjauan berpandu melalui galeri khas untuk melihat bagaimana bahan mentah diproses secara automatik sehingga menjadi produk siap yang sedia dipasarkan.
+          </div>
+        </div>
+
+        <!-- Aktiviti 3 -->
+        <div class="activity-card">
+          <button type="button" class="activity-header" aria-expanded="false">
+            <div class="icon-circle bg-green">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+              </svg>
+            </div>
+            <div class="activity-title-wrap">
+              <span class="activity-time">11.00 Pagi</span>
+              <h4>Sesi Soal Jawab &amp; Kerjaya</h4>
+              <p>Berkongsi pengalaman bersama pasukan teknikal.</p>
+            </div>
+            <span class="chevron">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </span>
+          </button>
+          <div class="activity-details">
+            Ruang interaksi untuk murid dan ibu bapa bertanyakan tentang laluan kemahiran SKM dalam bidang pemprosesan makanan, kawalan kualiti dan peluang kerja masa depan.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Komentar Ibu Bapa -->
+    <section aria-label="Komentar">
+      <h2 class="section-heading">Komentar Ibu Bapa</h2>
+      <div class="quote-card">
+        <p class="quote-text">
+          “Lawatan industri sebegini sangat bermanfaat supaya anak-anak nampak sendiri standard tinggi dalam pengeluaran makanan moden serta disiplin kerja sebenar.”
+        </p>
+        <div class="quote-author">— Pn. Aminah binti Ismail, Wakil Ibu Bapa</div>
+      </div>
+    </section>
+
+    <!-- Peringatan Pakaian & Persediaan -->
+    <section class="notice-box">
+      <strong>Peringatan untuk Peserta</strong>
+      <ul>
+        <li>Pakai pakaian sukan / uniform kemas dan kasut bertutup penuh.</li>
+        <li>Sila bawa botol air sendiri dan patuhi arahan guru pengiring.</li>
+        <li>Pendaftaran kehadiran awal memudahkan pengurusan bas dan pas pelawat.</li>
+      </ul>
+    </section>
+
+    <!-- Butang Utama Bawah -->
+    <button type="button" class="btn btn-primary btn-full" data-open-modal>
+      Daftar kehadiran
+    </button>
+
+  </main>
+
+  <footer>
+    <p>Program Lawatan Industri SKM 2 &bull; Selasa, 2 Februari 2027</p>
+    <p>Kilang Nestlé Rembau, Negeri Sembilan</p>
+  </footer>
+
+  <!-- Bar Butang Melekat di Bawah Skrin -->
+  <div class="sticky-cta">
+    <div class="sticky-cta-inner">
+      <button type="button" class="btn btn-primary btn-full" data-open-modal>
+        Daftar kehadiran
+      </button>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL PENDAFTARAN ==================== -->
+  <div id="modalDaftar" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="modalTitle">Borang Daftar Kehadiran</h3>
+        <button type="button" class="close-btn" id="btnCloseModal" aria-label="Tutup borang">&times;</button>
+      </div>
+
+      <!-- Borang Pendaftaran -->
+      <form id="formDaftar">
+        <div class="form-group">
+          <label for="namaPeserta">Nama Penuh Murid / Peserta</label>
+          <input type="text" id="namaPeserta" class="form-control" placeholder="Contoh: Ahmad bin Razak" required>
+        </div>
+
+        <div class="form-group">
+          <label>Kategori Kehadiran</label>
+          <div class="radio-group">
+            <label class="radio-option">
+              <input type="radio" name="kategori" value="Murid SKM 2" checked>
+              Murid SKM 2
+            </label>
+            <label class="radio-option">
+              <input type="radio" name="kategori" value="Ibu Bapa / Penjaga">
+              Ibu Bapa / Penjaga
+            </label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="noTelefon">No. Telefon untuk Dihubungi (WhatsApp)</label>
+          <input type="tel" id="noTelefon" class="form-control" placeholder="Contoh: 012-3456789" required>
+        </div>
+
+        <div class="form-group">
+          <label for="catatan">Catatan Tambahan (Pilihan)</label>
+          <input type="text" id="catatan" class="form-control" placeholder="Alahan makanan / keperluan khas">
+        </div>
+
+        <div class="form-group">
+          <label class="checkbox-row">
+            <input type="checkbox" id="pengakuan" required>
+            <span>Saya mengesahkan maklumat di atas benar dan bersetuju mematuhi peraturan keselamatan di Kilang Nestlé Rembau pada 2.2.2027.</span>
+          </label>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">Hantar Pendaftaran</button>
+      </form>
+
+      <!-- Paparan Berjaya Daftar -->
+      <div id="successState" class="success-state">
+        <div class="success-icon">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+        </div>
+        <h3 style="font-size: 1.25rem; font-weight: 800;">Pendaftaran Direkodkan!</h3>
+        <p style="font-size: 0.88rem; color: #334155; margin-top: 4px;">
+          Terima kasih. Berikut adalah ringkasan kehadiran anda:
+        </p>
+
+        <div class="slip-box" id="slipRingkasan">
+          <!-- Diisi secara automatik melalui JavaScript -->
+        </div>
+
+        <button type="button" class="btn btn-secondary btn-full" id="btnDaftarLagi" style="margin-bottom: 8px;">
+          Daftar peserta lain
+        </button>
+        <button type="button" class="btn btn-primary btn-full" id="btnTutupSelesai">
+          Selesai
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== JAVASCRIPT INTERAKTIF ==================== -->
+  <script>
+    (function () {
+      const modal = document.getElementById('modalDaftar');
+      const form = document.getElementById('formDaftar');
+      const successState = document.getElementById('successState');
+      const slipRingkasan = document.getElementById('slipRingkasan');
+      const toast = document.getElementById('toast');
+
+      // Fungsi paparkan notifikasi ringkas (tanpa alert)
+      function showToast(message) {
+        toast.textContent = message;
+        toast.classList.add('show');
+        setTimeout(() => toast.classList.remove('show'), 2600);
+      }
+
+      // Fungsi salin teks selamat untuk pelbagai pelayar
+      function copyText(text, successMsg) {
+        const tempInput = document.createElement('textarea');
+        tempInput.value = text;
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        try {
+          document.execCommand('copy');
+          showToast(successMsg);
+        } catch (err) {
+          showToast('Tidak dapat menyalin teks.');
+        }
+        document.body.removeChild(tempInput);
+      }
+
+      // Buka modal pendaftaran
+      document.querySelectorAll('[data-open-modal]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          modal.classList.add('active');
+          document.body.style.overflow = 'hidden';
+        });
+      });
+
+      // Tutup modal pendaftaran
+      function closeModal() {
+        modal.classList.remove('active');
+        document.body.style.overflow = '';
+      }
+
+      document.getElementById('btnCloseModal').addEventListener('click', closeModal);
+      document.getElementById('btnTutupSelesai').addEventListener('click', closeModal);
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) closeModal();
+      });
+
+      // Butang tatal lancar
+      document.getElementById('btnScrollInfo').addEventListener('click', () => {
+        document.getElementById('infoProgram').scrollIntoView({ behavior: 'smooth' });
+      });
+
+      document.getElementById('btnScrollAktiviti').addEventListener('click', () => {
+        document.getElementById('seksyenAktiviti').scrollIntoView({ behavior: 'smooth' });
+      });
+
+      // Butang salin alamat & info tarikh
+      document.getElementById('btnCopyAlamat').addEventListener('click', () => {
+        copyText(
+          'Kilang Nestlé Rembau, Kawasan Perindustrian Chembong, Rembau, Negeri Sembilan',
+          'Alamat kilang berjaya disalin!'
+        );
+      });
+
+      document.getElementById('btnSimpanTarikh').addEventListener('click', () => {
+        copyText(
+          'Lawatan Industri SKM 2 (Pengeluaran Makanan) | Selasa, 2.2.2027 | Kilang Nestlé Rembau | Berkumpul jam 7.30 pagi',
+          'Info tarikh berjaya disalin!'
+        );
+      });
+
+      // Akordion kad aktiviti
+      document.querySelectorAll('.activity-header').forEach(header => {
+        header.addEventListener('click', () => {
+          const card = header.closest('.activity-card');
+          const isOpen = card.classList.toggle('open');
+          header.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        });
+      });
+
+      // Pengendalian borang pendaftaran
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const nama = document.getElementById('namaPeserta').value.trim();
+        const telefon = document.getElementById('noTelefon').value.trim();
+        const kategori = form.querySelector('input[name="kategori"]:checked').value;
+        const catatan = document.getElementById('catatan').value.trim() || 'Tiada';
+
+        if (!nama || !telefon) return;
+
+        // Jana slip ringkasan
+        slipRingkasan.innerHTML = `
+          <p><strong>Program:</strong> Lawatan Industri SKM 2</p>
+          <p><strong>Tarikh:</strong> Selasa, 2 Februari 2027</p>
+          <p><strong>Tempat:</strong> Kilang Nestlé Rembau</p>
+          <hr style="border: 0; border-top: 1px solid #cbd5e1; margin: 8px 0;">
+          <p><strong>Nama:</strong> ${nama}</p>
+          <p><strong>Kategori:</strong> ${kategori}</p>
+          <p><strong>No. Telefon:</strong> ${telefon}</p>
+          <p><strong>Catatan:</strong> ${catatan}</p>
+        `;
+
+        form.style.display = 'none';
+        successState.classList.add('active');
+        showToast('Kehadiran berjaya didaftarkan!');
+      });
+
+      // Reset borang untuk daftar peserta lain
+      document.getElementById('btnDaftarLagi').addEventListener('click', () => {
+        form.reset();
+        successState.classList.remove('active');
+        form.style.display = 'block';
+      });
+    })();
+  </script>
+</body>
+</html>
