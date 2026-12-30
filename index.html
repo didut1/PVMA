@@ -148,7 +148,7 @@ textarea{min-height:70px;resize:vertical}
 </head>
 <body>
 <div class="top"><div class="wrap">
-  <a class="home" href="contoh.html" title="Kembali ke menu contoh">🏠 Menu</a>
+  <button class="home" type="button" onclick="document.querySelector('.phb[data-p=\'0\']').click()" title="Kembali ke menu utama">🏠 Menu</button>
   <button class="home" id="resetAll" type="button" data-key="makmal-salad-v1" title="Padam kemajuan dan mula semula">🔄 Mula semula</button>
   <span class="brand">Makmal Salad Chef Pro</span>
   <nav class="ph" aria-label="Fasa Kolb">
@@ -658,8 +658,8 @@ layout();build();renderLeaf();requestAnimationFrame(loop);go(S.phase||0);
 (function(){const N=["Alami","Renung","Faham","Cuba"];
   const ph=n=>document.querySelector('.phb[data-p="'+n+'"]');
   document.querySelectorAll('.panel[data-p]').forEach(p=>{const i=+p.dataset.p;const d=document.createElement('div');d.className='pnav';
-    d.innerHTML=(i>0?'<button class="btn ghost" data-nav="'+(i-1)+'">← '+(i)+' '+N[i-1]+'</button>':'<a class="btn ghost" href="contoh.html">🏠 Menu contoh</a>')+'<span class="sp"></span>'+
-      (i<3?'<button class="btn" data-nav="'+(i+1)+'">'+(i+2)+' '+N[i+1]+' →</button>':'<a class="btn" href="contoh.html">Selesai: kembali ke menu 🏠</a>');
+    d.innerHTML=(i>0?'<button class="btn ghost" data-nav="'+(i-1)+'">← '+(i)+' '+N[i-1]+'</button>':'<button class="btn ghost" data-nav="0">🏠 Menu utama</button>')+'<span class="sp"></span>'+
+      (i<3?'<button class="btn" data-nav="'+(i+1)+'">'+(i+2)+' '+N[i+1]+' →</button>':'<button class="btn" data-nav="0">Selesai: kembali ke menu 🏠</button>');
     p.appendChild(d);});
   document.querySelectorAll('[data-nav]').forEach(b=>{const pan=b.closest('.panel'),n=+b.dataset.nav,old=pan&&n>+pan.dataset.p?pan.querySelector('[data-go="'+n+'"]'):null;
     if(old&&old.parentElement&&old.parentElement.classList.contains('row')&&old.parentElement.children.length===1)old.parentElement.hidden=true;
